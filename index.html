@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mounika Madupoju | Developer Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💜</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="portfolio-bg" id="portfolioBg">
+    <div class="bg-overlay"></div>
+    <div class="ambient-glow glow-cyan"></div>
+    <div class="ambient-glow glow-purple"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="nav-container">
+
+      <a href="#home" class="brand-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="mLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#8b5cf6" />
+                <stop offset="50%" stop-color="#3b82f6" />
+                <stop offset="100%" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+            <path d="M8 32V10L17 23L23 14L32 32" stroke="url(#mLogoGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Mounika</span>
+          <span class="brand-title">Developer</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-item active">
+          <i class="fa-solid fa-house"></i>
+          <span>Home</span>
+        </a>
+        <a href="#skills" class="nav-item">
+          <i class="fa-solid fa-code"></i>
+          <span>Skills</span>
+        </a>
+        <a href="#projects" class="nav-item">
+          <i class="fa-solid fa-diagram-project"></i>
+          <span>Projects</span>
+        </a>
+        <a href="#experience" class="nav-item">
+          <i class="fa-regular fa-square-check"></i>
+          <span>Experience</span>
+        </a>
+        <a href="#contact" class="nav-item">
+          <i class="fa-regular fa-envelope"></i>
+          <span>Contact</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="mailto:madupojumounika0@gmail.com" class="btn-talk" title="Send Email">
+          <span>Let's Talk</span>
+          <i class="fa-solid fa-paper-plane"></i>
+        </a>
+        
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="hero-section" id="home">
+    <div class="hero-container">
+
+      <div class="hero-visual-space">
+        
+      </div>
+
+      <div class="hero-content">
+
+        <div class="greeting-text">
+          <span>Hello, I'm</span>
+          <span class="heart-symbol">♡</span>
+        </div>
+
+        <h1 class="hero-name">
+          Mounika Madupoju
+        </h1>
+
+        <div class="hero-education">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>3rd Year B.Tech | CSE (AI &amp; ML)</span>
+        </div>
+
+        <p class="hero-tagline">
+          Turning Ideas into Intelligent Solutions 🚀
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn-primary" id="btnExplore">
+            <span>Explore My Work</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          
+          <a href="assets/resume.pdf" download="Mounika_Madupoju_Resume.pdf" target="_blank" class="btn-secondary" id="btnResume">
+            <span>Download Resume</span>
+            <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+
+        <div class="social-links-row">
+          <a href="https://github.com/madupojumounika" target="_blank" rel="noopener noreferrer" class="social-icon-btn github" aria-label="GitHub" title="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/mounikamadupoju/" target="_blank" rel="noopener noreferrer" class="social-icon-btn linkedin" aria-label="LinkedIn" title="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" class="social-icon-btn whatsapp" aria-label="WhatsApp Channel" title="WhatsApp Channel">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="https://x.com/Mouni_Madupoju" target="_blank" rel="noopener noreferrer" class="social-icon-btn twitter" aria-label="X (Twitter)" title="X (Twitter)">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+        </div>
+
+        <div class="neon-status-card">
+          <i class="fa-regular fa-star star-icon"></i>
+          <span class="status-text">
+            Building a Smarter Tomorrow<br>with Code ✨
+          </span>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="mouse-icon">
+        <div class="mouse-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+      <i class="fa-solid fa-arrow-down"></i>
+    </div>
+
+  </main>
+
+  <section class="content-section" id="skills">
+    <div class="section-container">
+      
+      <div class="section-header">
+        <span class="section-badge">
+          <i class="fa-solid fa-code"></i> Technical Stack
+        </span>
+        <h2 class="section-title">Skills &amp; <span class="gradient-text">Technologies</span></h2>
+        <p class="section-subtitle">Languages, frameworks, databases, and AI tooling I utilize to build modern solutions.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-category-card glass-panel theme-languages">
+          <div class="card-glow languages-glow"></div>
+          <div class="category-header">
+            <div class="category-icon orange">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div>
+              <h3>Programming Languages</h3>
+              <p>Core problem solving &amp; logic</p>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag java"><i class="fa-brands fa-java"></i> Java</span>
+            <span class="skill-tag python"><i class="fa-brands fa-python"></i> Python</span>
+            <span class="skill-tag js"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="skill-tag dsa"><i class="fa-solid fa-terminal"></i> DSA &amp; OOPs</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card glass-panel theme-frontend">
+          <div class="card-glow frontend-glow"></div>
+          <div class="category-header">
+            <div class="category-icon cyan">
+              <i class="fa-brands fa-react"></i>
+            </div>
+            <div>
+              <h3>Frontend Development</h3>
+              <p>Responsive, aesthetic user interfaces</p>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag react"><i class="fa-brands fa-react"></i> React.js</span>
+            <span class="skill-tag tailwind"><i class="fa-solid fa-wind"></i> Tailwind CSS</span>
+            <span class="skill-tag html"><i class="fa-brands fa-html5"></i> HTML5</span>
+            <span class="skill-tag css"><i class="fa-brands fa-css3-alt"></i> Modern CSS3</span>
+            <span class="skill-tag responsive"><i class="fa-solid fa-mobile-screen"></i> Responsive UI</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card glass-panel theme-backend">
+          <div class="card-glow backend-glow"></div>
+          <div class="category-header">
+            <div class="category-icon green">
+              <i class="fa-brands fa-node"></i>
+            </div>
+            <div>
+              <h3>Backend &amp; Architecture</h3>
+              <p>High-performance REST APIs &amp; services</p>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag node"><i class="fa-brands fa-node-js"></i> Node.js</span>
+            <span class="skill-tag express"><i class="fa-solid fa-server"></i> Express.js</span>
+            <span class="skill-tag api"><i class="fa-solid fa-network-wired"></i> RESTful APIs</span>
+            <span class="skill-tag jwt"><i class="fa-solid fa-shield-halved"></i> JWT &amp; RBAC</span>
+            <span class="skill-tag kafka"><i class="fa-solid fa-bolt"></i> Apache Kafka</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card glass-panel theme-databases">
+          <div class="card-glow databases-glow"></div>
+          <div class="category-header">
+            <div class="category-icon blue">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <div>
+              <h3>Databases &amp; Storage</h3>
+              <p>Relational, NoSQL, and query tuning</p>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag postgres"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+            <span class="skill-tag mongo"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+            <span class="skill-tag mysql"><i class="fa-solid fa-table"></i> MySQL</span>
+            <span class="skill-tag dsa"><i class="fa-solid fa-magnifying-glass-chart"></i> Query Tuning</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card glass-panel theme-cloud">
+          <div class="card-glow cloud-glow"></div>
+          <div class="category-header">
+            <div class="category-icon azure">
+              <i class="fa-solid fa-cloud"></i>
+            </div>
+            <div>
+              <h3>Cloud, DevOps &amp; Tools</h3>
+              <p>Deployment, CI/CD, and pipelines</p>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag git"><i class="fa-brands fa-git-alt"></i> Git &amp; GitHub</span>
+            <span class="skill-tag cicd"><i class="fa-solid fa-infinity"></i> CI/CD</span>
+            <span class="skill-tag aws"><i class="fa-brands fa-aws"></i> AWS</span>
+            <span class="skill-tag azure"><i class="fa-brands fa-microsoft"></i> Azure</span>
+            <span class="skill-tag linux"><i class="fa-brands fa-linux"></i> Linux</span>
+            <span class="skill-tag vercel"><i class="fa-solid fa-rocket"></i> Vercel</span>
+            <span class="skill-tag postman"><i class="fa-solid fa-paper-plane"></i> Postman</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card glass-panel theme-ai">
+          <div class="card-glow ai-glow"></div>
+          <div class="category-header">
+            <div class="category-icon magenta">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <div>
+              <h3>Generative AI &amp; Innovation</h3>
+              <p>LLM integration and intelligent workflows</p>
+            </div>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag llm"><i class="fa-solid fa-robot"></i> LLM Integration</span>
+            <span class="skill-tag chatbot"><i class="fa-solid fa-comments"></i> AI Chatbot Dev</span>
+            <span class="skill-tag prompt"><i class="fa-solid fa-terminal"></i> Prompt Eng</span>
+            <span class="skill-tag google-ai"><i class="fa-brands fa-google"></i> Google AI APIs</span>
+            <span class="skill-tag copilot"><i class="fa-brands fa-github"></i> GitHub Copilot</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="content-section" id="projects">
+    <div class="section-container">
+      
+      <div class="section-header">
+        <span class="section-badge">
+          <i class="fa-solid fa-diagram-project"></i> Portfolio
+        </span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Real-world applications, open-source utilities, and AI platforms I've engineered.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card glass-panel">
+          <div class="project-header">
+            <div class="project-type-badge">Open Source • CLI Tool</div>
+            <div class="project-links">
+              <a href="https://github.com/madupojumounika" target="_blank" title="Source Code" class="proj-icon-link">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.npmjs.com" target="_blank" title="Live on NPM" class="proj-icon-link">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Countro - Node.js CLI Utility</h3>
+          <p class="project-desc">
+            An open-source command-line tool published on npm that has gained <strong>700+ downloads</strong>. Provides intuitive file management, CRUD directory operations, tree view visualization, and file copying/moving via Commander.js.
+          </p>
+          <div class="project-highlights">
+            <span><i class="fa-solid fa-check"></i> 700+ NPM Downloads</span>
+            <span><i class="fa-solid fa-check"></i> Interactive Tree &amp; File CRUD</span>
+          </div>
+          <div class="project-tech-stack">
+            <span class="tech-pill">Node.js</span>
+            <span class="tech-pill">Commander.js</span>
+            <span class="tech-pill">NPM</span>
+            <span class="tech-pill">CLI Automation</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-panel featured-project">
+          <div class="featured-glow"></div>
+          <div class="project-header">
+            <div class="project-type-badge featured">AI Healthcare Platform</div>
+            <div class="project-links">
+              <a href="https://github.com/madupojumounika" target="_blank" title="Source Code" class="proj-icon-link">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://github.com/madupojumounika" target="_blank" title="Live Demo" class="proj-icon-link">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">MedLink - AI-Assisted Hospital Referral</h3>
+          <p class="project-desc">
+            A comprehensive healthcare referral application built on the MERN stack with Python. Supports 3 distinct user roles (Patients, Doctors, Hospital Admins) with role-based access control, secure JWT authentication, and AI-powered hospital triage recommendations.
+          </p>
+          <div class="project-highlights">
+            <span><i class="fa-solid fa-check"></i> Multi-Role RBAC &amp; JWT Security</span>
+            <span><i class="fa-solid fa-check"></i> AI Hospital Recommendation Engine</span>
+          </div>
+          <div class="project-tech-stack">
+            <span class="tech-pill">React</span>
+            <span class="tech-pill">Node.js</span>
+            <span class="tech-pill">Express</span>
+            <span class="tech-pill">MongoDB</span>
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">Tailwind CSS</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-panel">
+          <div class="project-header">
+            <div class="project-type-badge">EdTech Community</div>
+            <div class="project-links">
+              <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" title="Community Channel" class="proj-icon-link">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">CareerX Origin Student Platform</h3>
+          <p class="project-desc">
+            Founded and spearheaded the tech foundation and outreach for CareerX Origin, scaling to over <strong>600+ students</strong>. Curates 100+ vetted internships, hackathons, and structured technical roadmaps for budding developers.
+          </p>
+          <div class="project-highlights">
+            <span><i class="fa-solid fa-check"></i> 600+ Active Student Reach</span>
+            <span><i class="fa-solid fa-check"></i> 100+ Opportunities Curated</span>
+          </div>
+          <div class="project-tech-stack">
+            <span class="tech-pill">Community Tech</span>
+            <span class="tech-pill">Leadership</span>
+            <span class="tech-pill">Mentorship</span>
+            <span class="tech-pill">WhatsApp API</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-panel">
+          <div class="project-header">
+            <div class="project-type-badge">Enterprise Backend</div>
+            <div class="project-links">
+              <a href="https://github.com/madupojumounika" target="_blank" title="Source Code" class="proj-icon-link">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">High-Throughput Kafka Data Pipeline</h3>
+          <p class="project-desc">
+            Engineered during the JPMorgan Chase Software Engineering Virtual Program. Implemented scalable Java Spring Boot backend services and Apache Kafka data stream processing exceeding <strong>1,000+ events per minute</strong> with JSON serialization.
+          </p>
+          <div class="project-highlights">
+            <span><i class="fa-solid fa-check"></i> 1,000+ Events/min Stream Processing</span>
+            <span><i class="fa-solid fa-check"></i> Scalable Microservices Architecture</span>
+          </div>
+          <div class="project-tech-stack">
+            <span class="tech-pill">Java</span>
+            <span class="tech-pill">Spring Boot</span>
+            <span class="tech-pill">Apache Kafka</span>
+            <span class="tech-pill">REST APIs</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="content-section" id="experience">
+    <div class="section-container">
+      
+      <div class="section-header">
+        <span class="section-badge">
+          <i class="fa-solid fa-route"></i> Career &amp; Education Flow
+        </span>
+        <h2 class="section-title">Experience &amp; <span class="gradient-text">Academic Journey</span></h2>
+        <p class="section-subtitle">A chronological 3D flow of my leadership, engineering internships, and college education.</p>
+      </div>
+
+      <div class="journey-flow-centered">
+        
+        <div class="journey-track-wrapper">
+          <div class="journey-laser-beam"></div>
+
+          <div class="journey-station station-active">
+            <div class="station-node">
+              <span class="station-index">01</span>
+              <div class="station-radar"></div>
+            </div>
+            
+            <div class="journey-card glass-panel card-3d">
+              <div class="journey-card-glow cyan-beam"></div>
+              
+              <div class="card-status-row">
+                <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> June 2026 - Present</span>
+                <span class="live-pulse-badge"><span class="pulse-dot"></span> Active &amp; Scaling</span>
+              </div>
+              
+              <div class="role-header">
+                
+                <div class="company-logo-badge cx-logo" title="CareerX Origin Logo">
+                  <span class="logo-letters">CX</span>
+                </div>
+                <div>
+                  <h3 class="journey-role">Co-Founder</h3>
+                  <h4 class="journey-company">
+                    <span class="company-name-highlight">CareerX Origin</span> • Hyderabad, India
+                  </h4>
+                </div>
+              </div>
+
+              <p class="journey-summary">
+                Co-founded and scaled a student-centric technical community, connecting collegiate developers with real-world hackathons, internships, and skill roadmaps.
+              </p>
+
+              <div class="journey-metrics-row">
+                <div class="metric-pill">
+                  <i class="fa-solid fa-users"></i>
+                  <span><strong>600+</strong> Students Scaled</span>
+                </div>
+                <div class="metric-pill">
+                  <i class="fa-solid fa-briefcase"></i>
+                  <span><strong>100+</strong> Opportunities Curated</span>
+                </div>
+                <div class="metric-pill">
+                  <i class="fa-solid fa-handshake-angle"></i>
+                  <span><strong>3+</strong> Community Initiatives</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="journey-station">
+            <div class="station-node">
+              <span class="station-index">02</span>
+              <div class="station-radar"></div>
+            </div>
+            
+            <div class="journey-card glass-panel card-3d">
+              <div class="journey-card-glow green-beam"></div>
+              
+              <div class="card-status-row">
+                <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> May 2026 - August 2026</span>
+                <span class="type-pill-badge">Software Internship</span>
+              </div>
+
+              <div class="role-header">
+                
+                <div class="company-logo-badge uptoskills-logo" title="UptoSkills Logo">
+                  <span class="logo-letters">&lt;US/&gt;</span>
+                </div>
+                <div>
+                  <h3 class="journey-role">Full Stack Development Intern</h3>
+                  <h4 class="journey-company">
+                    <span class="company-name-highlight">UptoSkills</span> • Remote
+                  </h4>
+                </div>
+              </div>
+
+              <p class="journey-summary">
+                Developed production REST API endpoints with Node.js, Express, and PostgreSQL. Enforced role-based access control and accelerated query response times.
+              </p>
+
+              <div class="journey-metrics-row">
+                <div class="metric-pill">
+                  <i class="fa-solid fa-server"></i>
+                  <span><strong>10+</strong> RESTful API Endpoints</span>
+                </div>
+                <div class="metric-pill">
+                  <i class="fa-solid fa-bolt"></i>
+                  <span><strong>15%</strong> Query Optimization</span>
+                </div>
+                <div class="metric-pill">
+                  <i class="fa-solid fa-shield-halved"></i>
+                  <span>RBAC &amp; Validation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="journey-station">
+            <div class="station-node">
+              <span class="station-index">03</span>
+              <div class="station-radar"></div>
+            </div>
+            
+            <div class="journey-card glass-panel card-3d">
+              <div class="journey-card-glow purple-beam"></div>
+              
+              <div class="card-status-row">
+                <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> March 2026 - April 2026</span>
+                <span class="type-pill-badge">Enterprise Simulation</span>
+              </div>
+
+              <div class="role-header">
+                
+                <div class="company-logo-badge jpmc-logo" title="JPMorgan Chase & Co. Logo">
+                  <span class="logo-letters">JPMC</span>
+                </div>
+                <div>
+                  <h3 class="journey-role">Software Engineering Program</h3>
+                  <h4 class="journey-company">
+                    <span class="company-name-highlight">JPMorgan Chase &amp; Co.</span> (Forage) • Remote
+                  </h4>
+                </div>
+              </div>
+
+              <p class="journey-summary">
+                Implemented Java Spring Boot services and scalable event-driven stream processing pipelines handling heavy enterprise JSON payloads.
+              </p>
+
+              <div class="journey-metrics-row">
+                <div class="metric-pill">
+                  <i class="fa-solid fa-gauge-high"></i>
+                  <span><strong>1,000+</strong> Events/min</span>
+                </div>
+                <div class="metric-pill">
+                  <i class="fa-solid fa-cubes"></i>
+                  <span>Apache Kafka Stream</span>
+                </div>
+                <div class="metric-pill">
+                  <i class="fa-brands fa-java"></i>
+                  <span>Java &amp; Spring Boot</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="journey-station">
+            <div class="station-node">
+              <span class="station-index">04</span>
+              <div class="station-radar"></div>
+            </div>
+            
+            <div class="journey-card glass-panel card-3d">
+              <div class="journey-card-glow gold-beam"></div>
+              
+              <div class="card-status-row">
+                <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> 2024 - 2028</span>
+                <span class="type-pill-badge gold">Undergraduate Degree</span>
+              </div>
+
+              <div class="role-header">
+                
+                <div class="company-logo-badge clg-logo" title="Bharat Institute of Engineering and Science">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                  <h3 class="journey-role">B.Tech in Computer Science &amp; Engineering</h3>
+                  <h4 class="journey-company">
+                    <span class="company-name-highlight">Bharat Institute of Engineering and Science</span> • Hyderabad, Telangana
+                  </h4>
+                </div>
+              </div>
+
+              <p class="journey-summary">
+                Pursuing comprehensive undergraduate coursework in Data Structures, Algorithms, Computer Networks, Operating Systems, and Artificial Intelligence.
+              </p>
+
+              <div class="journey-metrics-row">
+                <div class="metric-pill gold-pill">
+                  <i class="fa-solid fa-star"></i>
+                  <span><strong>CGPA: 8.95</strong> (Top Academic Rank)</span>
+                </div>
+                <div class="metric-pill">
+                  <i class="fa-solid fa-book-open"></i>
+                  <span>CSE Core Fundamentals</span>
+                </div>
+                <div class="metric-pill">
+                  <i class="fa-solid fa-award"></i>
+                  <span>Academic Excellence Award</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="milestones-ribbon-section">
+        <div class="ribbon-header">
+          <span class="ribbon-tag"><i class="fa-solid fa-award"></i> Verified Credentials</span>
+          <h3 class="ribbon-title">Honors, Certifications &amp; Awards</h3>
+        </div>
+
+        <div class="milestones-ribbon-grid">
+          
+          <div class="milestone-ribbon-card glass-panel card-3d-tilt" data-tilt>
+            <div class="milestone-icon-wrap google">
+              <i class="fa-brands fa-google"></i>
+            </div>
+            <div class="ribbon-card-body">
+              <h4>Google Cloud: ML &amp; AI</h4>
+              <p>Google Cloud • Oct 2026</p>
+              <span class="ribbon-chip">Speech APIs &amp; NLP</span>
+            </div>
+          </div>
+
+          <div class="milestone-ribbon-card glass-panel card-3d-tilt" data-tilt>
+            <div class="milestone-icon-wrap microsoft">
+              <i class="fa-brands fa-microsoft"></i>
+            </div>
+            <div class="ribbon-card-body">
+              <h4>Generative AI in Azure</h4>
+              <p>Microsoft • May 2026</p>
+              <span class="ribbon-chip">Azure AI &amp; Agents</span>
+            </div>
+          </div>
+
+          <div class="milestone-ribbon-card glass-panel card-3d-tilt" data-tilt>
+            <div class="milestone-icon-wrap trophy">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+            <div class="ribbon-card-body">
+              <h4>Smart India Hackathon</h4>
+              <p>Ministry of Education • 2025 &amp; 2026</p>
+              <span class="ribbon-chip">Top 10 Finalist Team</span>
+            </div>
+          </div>
+
+          <div class="milestone-ribbon-card glass-panel card-3d-tilt" data-tilt>
+            <div class="milestone-icon-wrap medal">
+              <i class="fa-solid fa-medal"></i>
+            </div>
+            <div class="ribbon-card-body">
+              <h4>Academic Excellence</h4>
+              <p>BIES Hyderabad • April 2026</p>
+              <span class="ribbon-chip">Rank #1 CGPA: 8.95</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+    </div>
+  </section>
+
+    </div>
+  </section>
+
+  <section class="content-section" id="contact">
+    <div class="section-container">
+      
+      <div class="section-header">
+        <span class="section-badge">
+          <i class="fa-regular fa-envelope"></i> Get In Touch
+        </span>
+        <h2 class="section-title">Let's Build Something <span class="gradient-text">Exceptional</span></h2>
+        <p class="section-subtitle">Have a project, role, or collaboration in mind? Drop me a message below!</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info-card glass-panel">
+          <h3 class="contact-card-title">Contact Information</h3>
+          <p class="contact-card-subtitle">I'm always open to discussing new opportunities, full-stack projects, or community partnerships.</p>
+          
+          <div class="contact-methods">
+            
+            <a href="mailto:madupojumounika0@gmail.com" class="contact-item">
+              <div class="contact-item-icon email">
+                <i class="fa-regular fa-envelope"></i>
+              </div>
+              <div>
+                <span class="contact-item-label">Email Me</span>
+                <span class="contact-item-val">madupojumounika0@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="tel:+919121823390" class="contact-item">
+              <div class="contact-item-icon phone">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <span class="contact-item-label">Call / Phone</span>
+                <span class="contact-item-val">+91 9121823390</span>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <div class="contact-item-icon location">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <span class="contact-item-label">Location</span>
+                <span class="contact-item-val">Hyderabad, Telangana, India</span>
+              </div>
+            </div>
+
+            <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" class="contact-item">
+              <div class="contact-item-icon whatsapp">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div>
+                <span class="contact-item-label">WhatsApp Channel</span>
+                <span class="contact-item-val">CareerX Origin Updates</span>
+              </div>
+            </a>
+
+          </div>
+
+          <div class="contact-socials-block">
+            <span class="socials-label">Connect with me online:</span>
+            <div class="contact-social-icons">
+              <a href="https://github.com/madupojumounika" target="_blank" title="GitHub" class="contact-social-link">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/mounikamadupoju/" target="_blank" title="LinkedIn" class="contact-social-link">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://x.com/Mouni_Madupoju" target="_blank" title="X (Twitter)" class="contact-social-link">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+              <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" title="WhatsApp Channel" class="contact-social-link whatsapp">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card glass-panel">
+          <h3 class="form-title">Send a Message</h3>
+          
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="formName">Your Name</label>
+                <div class="input-wrap">
+                  <i class="fa-regular fa-user"></i>
+                  <input type="text" id="formName" name="name" placeholder="Mounika" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="formEmail">Your Email</label>
+                <div class="input-wrap">
+                  <i class="fa-regular fa-envelope"></i>
+                  <input type="email" id="formEmail" name="email" placeholder="name@example.com" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="formSubject">Subject</label>
+              <div class="input-wrap">
+                <i class="fa-solid fa-tag"></i>
+                <input type="text" id="formSubject" name="subject" placeholder="Project Inquiry / Job Opportunity" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="formMessage">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fa-regular fa-comment-dots"></i>
+                <textarea id="formMessage" name="message" rows="5" placeholder="Hi Mounika, I'd love to connect regarding..." required></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-primary form-submit-btn" id="formSubmitBtn">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="portfolio-footer">
+    <div class="footer-container">
+      
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-name">Mounika Madupoju</span>
+          <p class="footer-tagline">Building a Smarter Tomorrow with Code ✨</p>
+        </div>
+
+        <ul class="footer-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#home" class="back-to-top" title="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Mounika Madupoju. Designed &amp; Engineered with passion.</p>
+        <p>Hyderabad, Telangana • <a href="mailto:madupojumounika0@gmail.com">madupojumounika0@gmail.com</a></p>
+      </div>
+
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="customModal">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-icon">📄</div>
+      <h3 id="modalTitle">Mounika's Resume</h3>
+      <p id="modalDesc">Computer Science Undergraduate | Full Stack Developer &amp; Co-Founder</p>
+      <div class="modal-actions">
+        <a href="assets/resume.pdf" download="Mounika_Madupoju_Resume.pdf" target="_blank" class="btn-primary modal-action-btn" id="modalDownloadLink">
+          <i class="fa-solid fa-download"></i> Download Resume (PDF)
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <aside class="bg-helper-panel" id="bgHelperPanel">
+    <button class="bg-helper-toggle" id="bgHelperToggle" title="Background Settings">
+      <i class="fa-solid fa-image"></i>
+    </button>
+    <div class="bg-helper-menu" id="bgHelperMenu">
+      <div class="helper-header">
+        <h4>Background Setup</h4>
+        <span class="helper-badge">Easy Guide</span>
+      </div>
+      <p>Place your background image as:<br><code>assets/images/background.jpg</code></p>
+      <div class="helper-buttons">
+        <button class="helper-btn" id="loadReferenceBtn">View Sample BG</button>
+        <button class="helper-btn" id="resetBgBtn">Neon Theme BG</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

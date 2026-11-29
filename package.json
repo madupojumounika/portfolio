@@ -1,0 +1,13 @@
+{
+  "name": "mounika-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website for Mounika Madupoju",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
