@@ -88,13 +88,23 @@ document.addEventListener('DOMContentLoaded', () => {
   updateActiveNavLink();
 
   if (contactForm && formStatus) {
-    contactForm.addEventListener('submit', async (e) => {
-      e.preventDefault();
+    const submitBtn = document.getElementById('formSubmitBtn');
 
-      const name = document.getElementById('formName').value.trim();
-      const email = document.getElementById('formEmail').value.trim();
-      const subject = document.getElementById('formSubject').value.trim();
-      const message = document.getElementById('formMessage').value.trim();
+    async function handleFormSend(e) {
+      if (e) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+
+      const nameInput = document.getElementById('formName');
+      const emailInput = document.getElementById('formEmail');
+      const subjectInput = document.getElementById('formSubject');
+      const messageInput = document.getElementById('formMessage');
+
+      const name = nameInput ? nameInput.value.trim() : '';
+      const email = emailInput ? emailInput.value.trim() : '';
+      const subject = subjectInput ? subjectInput.value.trim() : '';
+      const message = messageInput ? messageInput.value.trim() : '';
 
       if (!name || !email || !message) {
         formStatus.className = 'form-status error';
@@ -108,7 +118,19 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      const submitBtn = document.getElementById('formSubmitBtn');
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        formStatus.className = 'form-status error';
+        formStatus.innerHTML = `
+          <div style="display:flex;align-items:center;gap:0.4rem;font-weight:700;">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <span>Invalid Email</span>
+          </div>
+          <div>Please enter a valid email address.</div>
+        `;
+        return;
+      }
+
       if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.innerHTML = `<span>Sending Message...</span> <i class="fa-solid fa-spinner fa-spin"></i>`;
@@ -174,7 +196,12 @@ document.addEventListener('DOMContentLoaded', () => {
           submitBtn.innerHTML = `<span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>`;
         }
       }
-    });
+    }
+
+    if (submitBtn) {
+      submitBtn.addEventListener('click', handleFormSend);
+    }
+    contactForm.addEventListener('submit', handleFormSend);
   }
 
   if (modalClose && customModal) {

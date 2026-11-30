@@ -1101,7 +1101,7 @@
         <div class="contact-form-card glass-panel">
           <h3 class="form-title">Send a Message</h3>
           
-          <form id="contactForm" class="contact-form">
+          <form id="contactForm" class="contact-form" onsubmit="return false;">
             <div class="form-row">
               <div class="form-group">
                 <label for="formName">Your Name</label>
@@ -1136,7 +1136,7 @@
               </div>
             </div>
 
-            <button type="submit" class="btn-primary form-submit-btn" id="formSubmitBtn">
+            <button type="button" class="btn-primary form-submit-btn" id="formSubmitBtn">
               <span>Send Message</span>
               <i class="fa-solid fa-paper-plane"></i>
             </button>
@@ -1248,6 +1248,6 @@
     </div>
   </div>
 
-  <script src="js/main.js?v=2.0"></script>
+  <script src="js/main.js?v=3.0"></script>
 </body>
 </html>
