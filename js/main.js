@@ -98,18 +98,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (!name || !email || !message) {
         formStatus.className = 'form-status error';
-        formStatus.textContent = 'Please fill in all required fields.';
+        formStatus.innerHTML = `
+          <div style="display:flex;align-items:center;gap:0.4rem;font-weight:700;">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <span>Missing Information</span>
+          </div>
+          <div>Please fill in your name, email, and message.</div>
+        `;
         return;
       }
 
       const submitBtn = document.getElementById('formSubmitBtn');
       if (submitBtn) {
         submitBtn.disabled = true;
-        submitBtn.innerHTML = `<span>Sending...</span> <i class="fa-solid fa-spinner fa-spin"></i>`;
+        submitBtn.innerHTML = `<span>Sending Message...</span> <i class="fa-solid fa-spinner fa-spin"></i>`;
       }
 
       formStatus.className = 'form-status';
-      formStatus.textContent = '';
+      formStatus.innerHTML = '';
 
       try {
         const response = await fetch('https://formsubmit.co/ajax/madupojumounika0@gmail.com', {
@@ -122,9 +128,11 @@ document.addEventListener('DOMContentLoaded', () => {
             name: name,
             email: email,
             _replyto: email,
-            _subject: `Portfolio Message from ${name}: ${subject || 'Inquiry'}`,
+            _subject: `Portfolio Message from ${name}: ${subject || 'New Inquiry'}`,
             subject: subject || 'Portfolio Inquiry',
-            message: message
+            message: message,
+            _captcha: 'false',
+            _template: 'table'
           })
         });
 
@@ -133,25 +141,33 @@ document.addEventListener('DOMContentLoaded', () => {
         if (response.ok || data.success === 'true' || data.success === true) {
           formStatus.className = 'form-status success';
           formStatus.innerHTML = `
-            <strong>Thank you, ${name}!</strong><br>
-            Your message has been sent directly to Mounika's inbox. I'll get back to you shortly! ✨
+            <div style="display:flex;align-items:center;gap:0.4rem;font-size:0.95rem;font-weight:700;">
+              <i class="fa-solid fa-circle-check" style="font-size:1.15rem;"></i>
+              <span>Message Sent Successfully!</span>
+            </div>
+            <div>Thank you, <strong>${name}</strong>! Your message has been sent to Mounika's email. I will get back to you shortly. ✨</div>
           `;
           contactForm.reset();
           if (submitBtn) {
             submitBtn.disabled = false;
-            submitBtn.innerHTML = `<span>Message Sent!</span> <i class="fa-solid fa-check"></i>`;
+            submitBtn.innerHTML = `<span>Sent Successfully!</span> <i class="fa-solid fa-check"></i>`;
+            submitBtn.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
             setTimeout(() => {
               submitBtn.innerHTML = `<span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>`;
-            }, 4000);
+              submitBtn.style.background = '';
+            }, 5000);
           }
         } else {
-          throw new Error(data.message || 'Failed to send message');
+          throw new Error(data.message || 'Submission failed');
         }
       } catch (err) {
         formStatus.className = 'form-status error';
         formStatus.innerHTML = `
-          Could not deliver message automatically. Please email Mounika directly at 
-          <a href="mailto:madupojumounika0@gmail.com" style="color: #c084fc; text-decoration: underline;">madupojumounika0@gmail.com</a>.
+          <div style="display:flex;align-items:center;gap:0.4rem;font-size:0.95rem;font-weight:700;">
+            <i class="fa-solid fa-circle-exclamation" style="font-size:1.15rem;"></i>
+            <span>Message Could Not Be Sent</span>
+          </div>
+          <div>Something went wrong. Please reach out directly to <a href="mailto:madupojumounika0@gmail.com" style="color: #c084fc; text-decoration: underline; font-weight: 600;">madupojumounika0@gmail.com</a>.</div>
         `;
         if (submitBtn) {
           submitBtn.disabled = false;
