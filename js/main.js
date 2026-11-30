@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
   updateActiveNavLink();
 
   if (contactForm && formStatus) {
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
 
       const name = document.getElementById('formName').value.trim();
@@ -108,29 +108,56 @@ document.addEventListener('DOMContentLoaded', () => {
         submitBtn.innerHTML = `<span>Sending...</span> <i class="fa-solid fa-spinner fa-spin"></i>`;
       }
 
-      setTimeout(() => {
-        formStatus.className = 'form-status success';
-        formStatus.innerHTML = `
-          <strong>Thank you, ${name}!</strong><br>
-          Your message has been sent to Mounika. I'll get back to you shortly! ✨
-        `;
+      formStatus.className = 'form-status';
+      formStatus.textContent = '';
 
-        const mailtoUrl = `mailto:madupojumounika0@gmail.com?subject=${encodeURIComponent(subject || 'Portfolio Inquiry')}&body=${encodeURIComponent(`Hi Mounika,\n\nName: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
-        
-        contactForm.reset();
+      try {
+        const response = await fetch('https://formsubmit.co/ajax/madupojumounika0@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            name: name,
+            email: email,
+            _replyto: email,
+            _subject: `Portfolio Message from ${name}: ${subject || 'Inquiry'}`,
+            subject: subject || 'Portfolio Inquiry',
+            message: message
+          })
+        });
+
+        const data = await response.json();
+
+        if (response.ok || data.success === 'true' || data.success === true) {
+          formStatus.className = 'form-status success';
+          formStatus.innerHTML = `
+            <strong>Thank you, ${name}!</strong><br>
+            Your message has been sent directly to Mounika's inbox. I'll get back to you shortly! ✨
+          `;
+          contactForm.reset();
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = `<span>Message Sent!</span> <i class="fa-solid fa-check"></i>`;
+            setTimeout(() => {
+              submitBtn.innerHTML = `<span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>`;
+            }, 4000);
+          }
+        } else {
+          throw new Error(data.message || 'Failed to send message');
+        }
+      } catch (err) {
+        formStatus.className = 'form-status error';
+        formStatus.innerHTML = `
+          Could not deliver message automatically. Please email Mounika directly at 
+          <a href="mailto:madupojumounika0@gmail.com" style="color: #c084fc; text-decoration: underline;">madupojumounika0@gmail.com</a>.
+        `;
         if (submitBtn) {
           submitBtn.disabled = false;
-          submitBtn.innerHTML = `<span>Message Sent!</span> <i class="fa-solid fa-check"></i>`;
-          setTimeout(() => {
-            submitBtn.innerHTML = `<span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>`;
-          }, 4000);
+          submitBtn.innerHTML = `<span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>`;
         }
-
-        setTimeout(() => {
-          window.location.href = mailtoUrl;
-        }, 1200);
-
-      }, 800);
+      }
     });
   }
 
