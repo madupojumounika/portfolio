@@ -5,48 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const navMenu = document.getElementById('navMenu');
   const customModal = document.getElementById('customModal');
   const modalClose = document.getElementById('modalClose');
-  const bgHelperToggle = document.getElementById('bgHelperToggle');
-  const bgHelperMenu = document.getElementById('bgHelperMenu');
-  const loadReferenceBtn = document.getElementById('loadReferenceBtn');
-  const resetBgBtn = document.getElementById('resetBgBtn');
   const contactForm = document.getElementById('contactForm');
   const formStatus = document.getElementById('formStatus');
-
-  const defaultBgImage = 'assets/images/background.jpg';
-  const referenceBgImage = 'assets/images/reference.jpg';
-
-  if (loadReferenceBtn) {
-    loadReferenceBtn.addEventListener('click', () => {
-      document.body.style.backgroundImage = `
-        linear-gradient(to right, rgba(7, 10, 19, 0.15) 0%, rgba(7, 10, 19, 0.3) 100%),
-        url('${referenceBgImage}')
-      `;
-      if (bgHelperMenu) bgHelperMenu.classList.remove('open');
-    });
-  }
-
-  if (resetBgBtn) {
-    resetBgBtn.addEventListener('click', () => {
-      document.body.style.backgroundImage = `
-        linear-gradient(to right, rgba(7, 10, 19, 0.15) 0%, rgba(7, 10, 19, 0.3) 100%),
-        url('${defaultBgImage}')
-      `;
-      if (bgHelperMenu) bgHelperMenu.classList.remove('open');
-    });
-  }
-
-  if (bgHelperToggle && bgHelperMenu) {
-    bgHelperToggle.addEventListener('click', (e) => {
-      e.stopPropagation();
-      bgHelperMenu.classList.toggle('open');
-    });
-
-    document.addEventListener('click', (e) => {
-      if (!bgHelperMenu.contains(e.target) && e.target !== bgHelperToggle) {
-        bgHelperMenu.classList.remove('open');
-      }
-    });
-  }
 
   if (mobileToggle && navMenu) {
     mobileToggle.addEventListener('click', () => {
@@ -204,6 +164,4 @@ document.addEventListener('DOMContentLoaded', () => {
       card.style.transform = '';
     });
   });
-
-  console.log('Mounika Portfolio loaded fully with all interactive sections.');
 });

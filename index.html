@@ -57,6 +57,10 @@
           <i class="fa-solid fa-diagram-project"></i>
           <span>Projects</span>
         </a>
+        <a href="#founder" class="nav-item">
+          <i class="fa-solid fa-crown"></i>
+          <span>Founder</span>
+        </a>
         <a href="#experience" class="nav-item">
           <i class="fa-regular fa-square-check"></i>
           <span>Experience</span>
@@ -298,62 +302,74 @@
       
       <div class="section-header">
         <span class="section-badge">
-          <i class="fa-solid fa-diagram-project"></i> Portfolio
+          <i class="fa-solid fa-diagram-project"></i> Portfolio Showcase
         </span>
         <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
-        <p class="section-subtitle">Real-world applications, open-source utilities, and AI platforms I've engineered.</p>
+        <p class="section-subtitle">Real-world AI platforms, full-stack applications, open-source packages, and community initiatives.</p>
       </div>
 
       <div class="projects-grid">
 
-        <div class="project-card glass-panel">
+        <div class="project-card glass-panel card-compact">
+          <div class="project-img-wrapper">
+            <img src="assets/images/projects/paypilot.jpg" alt="PayPilot AI" class="project-preview-img" loading="lazy">
+            <div class="project-img-overlay">
+              <span class="preview-badge"><i class="fa-solid fa-robot"></i> AI FinTech</span>
+            </div>
+          </div>
           <div class="project-header">
-            <div class="project-type-badge">Open Source • CLI Tool</div>
+            <div class="project-type-badge featured">Featured • AI Agent</div>
             <div class="project-links">
-              <a href="https://github.com/madupojumounika" target="_blank" title="Source Code" class="proj-icon-link">
+              <a href="https://github.com/madupojumounika/paypilot" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
                 <i class="fa-brands fa-github"></i>
               </a>
-              <a href="https://www.npmjs.com" target="_blank" title="Live on NPM" class="proj-icon-link">
+              <a href="https://paypilot-brown.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
               </a>
             </div>
           </div>
-          <h3 class="project-title">Countro - Node.js CLI Utility</h3>
+          <h3 class="project-title">PayPilot AI</h3>
           <p class="project-desc">
-            An open-source command-line tool published on npm that has gained <strong>700+ downloads</strong>. Provides intuitive file management, CRUD directory operations, tree view visualization, and file copying/moving via Commander.js.
+            Intelligent commerce platform with human-controlled payments. Converts high-level user purchase requests into structured, verified transaction workflows.
           </p>
           <div class="project-highlights">
-            <span><i class="fa-solid fa-check"></i> 700+ NPM Downloads</span>
-            <span><i class="fa-solid fa-check"></i> Interactive Tree &amp; File CRUD</span>
+            <span><i class="fa-solid fa-shield-halved"></i> Human-in-the-loop authorization</span>
+            <span><i class="fa-solid fa-cart-shopping"></i> Smart cart intent parsing &amp; budget tracking</span>
           </div>
           <div class="project-tech-stack">
-            <span class="tech-pill">Node.js</span>
-            <span class="tech-pill">Commander.js</span>
-            <span class="tech-pill">NPM</span>
-            <span class="tech-pill">CLI Automation</span>
+            <span class="tech-pill">Next.js</span>
+            <span class="tech-pill">React</span>
+            <span class="tech-pill">AI Agents</span>
+            <span class="tech-pill">Tailwind CSS</span>
+            <span class="tech-pill">Vercel</span>
           </div>
         </div>
 
-        <div class="project-card glass-panel featured-project">
-          <div class="featured-glow"></div>
+        <div class="project-card glass-panel card-compact">
+          <div class="project-img-wrapper">
+            <img src="assets/images/projects/medlink.jpg" alt="MedLink AI" class="project-preview-img" loading="lazy">
+            <div class="project-img-overlay">
+              <span class="preview-badge"><i class="fa-solid fa-notes-medical"></i> Healthcare AI</span>
+            </div>
+          </div>
           <div class="project-header">
-            <div class="project-type-badge featured">AI Healthcare Platform</div>
+            <div class="project-type-badge featured">Featured • Healthcare AI</div>
             <div class="project-links">
-              <a href="https://github.com/madupojumounika" target="_blank" title="Source Code" class="proj-icon-link">
+              <a href="https://github.com/madupojumounika/medlink" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
                 <i class="fa-brands fa-github"></i>
               </a>
-              <a href="https://github.com/madupojumounika" target="_blank" title="Live Demo" class="proj-icon-link">
+              <a href="https://medlink-nine-iota.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
               </a>
             </div>
           </div>
-          <h3 class="project-title">MedLink - AI-Assisted Hospital Referral</h3>
+          <h3 class="project-title">MedLink AI</h3>
           <p class="project-desc">
-            A comprehensive healthcare referral application built on the MERN stack with Python. Supports 3 distinct user roles (Patients, Doctors, Hospital Admins) with role-based access control, secure JWT authentication, and AI-powered hospital triage recommendations.
+            AI-assisted hospital referral and triage platform built with MERN and Python. Features role-based access control across 3 roles and automated hospital routing.
           </p>
           <div class="project-highlights">
-            <span><i class="fa-solid fa-check"></i> Multi-Role RBAC &amp; JWT Security</span>
-            <span><i class="fa-solid fa-check"></i> AI Hospital Recommendation Engine</span>
+            <span><i class="fa-solid fa-user-shield"></i> Multi-Role RBAC (Patients, Doctors, Admins)</span>
+            <span><i class="fa-solid fa-heart-pulse"></i> AI symptom triage &amp; hospital match engine</span>
           </div>
           <div class="project-tech-stack">
             <span class="tech-pill">React</span>
@@ -361,58 +377,247 @@
             <span class="tech-pill">Express</span>
             <span class="tech-pill">MongoDB</span>
             <span class="tech-pill">Python</span>
-            <span class="tech-pill">Tailwind CSS</span>
+            <span class="tech-pill">JWT</span>
           </div>
         </div>
 
-        <div class="project-card glass-panel">
-          <div class="project-header">
-            <div class="project-type-badge">EdTech Community</div>
-            <div class="project-links">
-              <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" title="Community Channel" class="proj-icon-link">
-                <i class="fa-brands fa-whatsapp"></i>
-              </a>
+        <div class="project-card glass-panel card-compact">
+          <div class="project-img-wrapper">
+            <img src="assets/images/projects/lifepilot.jpg" alt="LifePilot" class="project-preview-img" loading="lazy">
+            <div class="project-img-overlay">
+              <span class="preview-badge"><i class="fa-solid fa-bullseye"></i> Goal Planning</span>
             </div>
           </div>
-          <h3 class="project-title">CareerX Origin Student Platform</h3>
-          <p class="project-desc">
-            Founded and spearheaded the tech foundation and outreach for CareerX Origin, scaling to over <strong>600+ students</strong>. Curates 100+ vetted internships, hackathons, and structured technical roadmaps for budding developers.
-          </p>
-          <div class="project-highlights">
-            <span><i class="fa-solid fa-check"></i> 600+ Active Student Reach</span>
-            <span><i class="fa-solid fa-check"></i> 100+ Opportunities Curated</span>
-          </div>
-          <div class="project-tech-stack">
-            <span class="tech-pill">Community Tech</span>
-            <span class="tech-pill">Leadership</span>
-            <span class="tech-pill">Mentorship</span>
-            <span class="tech-pill">WhatsApp API</span>
-          </div>
-        </div>
-
-        <div class="project-card glass-panel">
           <div class="project-header">
-            <div class="project-type-badge">Enterprise Backend</div>
+            <div class="project-type-badge featured">Featured • Productivity AI</div>
             <div class="project-links">
-              <a href="https://github.com/madupojumounika" target="_blank" title="Source Code" class="proj-icon-link">
+              <a href="https://github.com/madupojumounika/lifepilot-alexa-action-agent" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
                 <i class="fa-brands fa-github"></i>
               </a>
+              <a href="https://lifepilot-alexa-action-agent.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
             </div>
           </div>
-          <h3 class="project-title">High-Throughput Kafka Data Pipeline</h3>
+          <h3 class="project-title">LifePilot</h3>
           <p class="project-desc">
-            Engineered during the JPMorgan Chase Software Engineering Virtual Program. Implemented scalable Java Spring Boot backend services and Apache Kafka data stream processing exceeding <strong>1,000+ events per minute</strong> with JSON serialization.
+            Personal AI action agent integrated with Alexa voice capabilities. Breaks down high-level user goals into approved, tracked daily routines.
           </p>
           <div class="project-highlights">
-            <span><i class="fa-solid fa-check"></i> 1,000+ Events/min Stream Processing</span>
-            <span><i class="fa-solid fa-check"></i> Scalable Microservices Architecture</span>
+            <span><i class="fa-solid fa-microphone"></i> Alexa voice action agent integration</span>
+            <span><i class="fa-solid fa-list-check"></i> Goal decomposition &amp; approval tracking</span>
           </div>
           <div class="project-tech-stack">
-            <span class="tech-pill">Java</span>
-            <span class="tech-pill">Spring Boot</span>
-            <span class="tech-pill">Apache Kafka</span>
+            <span class="tech-pill">React</span>
+            <span class="tech-pill">Node.js</span>
+            <span class="tech-pill">Alexa Skills</span>
+            <span class="tech-pill">AI Agents</span>
             <span class="tech-pill">REST APIs</span>
           </div>
+        </div>
+
+        <div class="project-card glass-panel card-compact">
+          <div class="project-img-wrapper">
+            <img src="assets/images/projects/codementor.jpg" alt="CodeMentor" class="project-preview-img" loading="lazy">
+            <div class="project-img-overlay">
+              <span class="preview-badge"><i class="fa-solid fa-code"></i> EdTech AI</span>
+            </div>
+          </div>
+          <div class="project-header">
+            <div class="project-type-badge featured">Featured • EdTech AI</div>
+            <div class="project-links">
+              <a href="https://github.com/madupojumounika/code-mentor" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://code-mentor-roan.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">CodeMentor</h3>
+          <p class="project-desc">
+            Interactive AI programming tutor providing real-time code analysis, step-by-step algorithmic guidance, and structured debugging across programming concepts.
+          </p>
+          <div class="project-highlights">
+            <span><i class="fa-solid fa-bug-slash"></i> Real-time code analysis &amp; debugging</span>
+            <span><i class="fa-solid fa-brain"></i> Step-by-step programming concept mentoring</span>
+          </div>
+          <div class="project-tech-stack">
+            <span class="tech-pill">React</span>
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">Generative AI</span>
+            <span class="tech-pill">REST APIs</span>
+            <span class="tech-pill">CSS3</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-panel card-compact">
+          <div class="project-img-wrapper">
+            <img src="assets/images/projects/countro.jpg" alt="Countro" class="project-preview-img" loading="lazy">
+            <div class="project-img-overlay">
+              <span class="preview-badge"><i class="fa-solid fa-terminal"></i> CLI Utility</span>
+            </div>
+          </div>
+          <div class="project-header">
+            <div class="project-type-badge os-badge">Open Source • CLI Utility</div>
+            <div class="project-links">
+              <a href="https://github.com/KatapallyVivek/countro-cli" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.npmjs.com/package/countro" target="_blank" rel="noopener noreferrer" title="NPM Package" class="proj-icon-link npm-link">
+                <i class="fa-brands fa-npm"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Countro - Node.js CLI Utility</h3>
+          <p class="project-desc">
+            Published open-source CLI utility on npm with <strong>700+ downloads</strong>. Offers fast directory file analysis, tree visualizations, and file operations.
+          </p>
+          <div class="project-highlights">
+            <span><i class="fa-solid fa-download"></i> 700+ Verified NPM Downloads</span>
+            <span><i class="fa-solid fa-folder-tree"></i> Interactive tree &amp; file CRUD operations</span>
+          </div>
+          <div class="project-tech-stack">
+            <span class="tech-pill">Node.js</span>
+            <span class="tech-pill">Commander.js</span>
+            <span class="tech-pill">NPM</span>
+            <span class="tech-pill">CLI Automation</span>
+            <span class="tech-pill">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-panel card-compact">
+          <div class="project-img-wrapper">
+            <img src="assets/images/projects/flavorhaven.jpg" alt="Flavor Haven" class="project-preview-img" loading="lazy">
+            <div class="project-img-overlay">
+              <span class="preview-badge"><i class="fa-solid fa-utensils"></i> Food &amp; Recipes</span>
+            </div>
+          </div>
+          <div class="project-header">
+            <div class="project-type-badge more-badge">Full Stack • Web App</div>
+            <div class="project-links">
+              <a href="https://github.com/madupojumounika/Flavor-Haven" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://flavor-haven-eta.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Flavor Haven</h3>
+          <p class="project-desc">
+            Modern culinary restaurant web app with dynamic dietary menus, interactive showcases, and real-time online table reservations.
+          </p>
+          <div class="project-highlights">
+            <span><i class="fa-solid fa-utensils"></i> Interactive menus &amp; reservation workflow</span>
+            <span><i class="fa-solid fa-calendar-check"></i> Fully responsive modern dining UI</span>
+          </div>
+          <div class="project-tech-stack">
+            <span class="tech-pill">React</span>
+            <span class="tech-pill">Tailwind CSS</span>
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">Vercel</span>
+          </div>
+        </div>
+
+      </div>
+  </section>
+
+
+  <section class="content-section" id="founder">
+    <div class="section-container">
+      
+      <div class="section-header">
+        <span class="section-badge">
+          <i class="fa-solid fa-crown"></i> Leadership &amp; Community
+        </span>
+        <h2 class="section-title">Co-Founder &amp; <span class="gradient-text">Community Lead</span></h2>
+        <p class="section-subtitle">Spearheading CareerX Origin — Empowering collegiate engineers with opportunities, technical roadmaps, and peer mentorship.</p>
+      </div>
+
+      <div class="founder-showcase-card glass-panel">
+        
+        <div class="founder-portrait-col">
+          <div class="founder-image-frame">
+            <img src="assets/images/mounika_founder.jpg" alt="Mounika Madupoju - Co-Founder of CareerX Origin" class="founder-portrait-img" loading="lazy">
+            <div class="floating-founder-tag top-left">
+              <i class="fa-solid fa-crown"></i> Co-Founder
+            </div>
+            <div class="floating-founder-tag bottom-right">
+              <i class="fa-brands fa-whatsapp"></i> 600+ Members
+            </div>
+          </div>
+        </div>
+
+        <div class="founder-content-col">
+          <div class="founder-tag-row">
+            <span class="founder-pill"><i class="fa-solid fa-bolt"></i> CareerX Origin</span>
+            <span class="founder-pill live"><span class="pulse-dot"></span> Active Leadership</span>
+          </div>
+
+          <h3 class="founder-heading">Building the Future of Collegiate Tech Communities</h3>
+          
+          <p class="founder-lead-text">
+            Co-founded and scaled <strong>CareerX Origin</strong> into a thriving student-first technical ecosystem. Connecting ambitious college students with industry-grade roadmaps, hackathon teams, and curated technical internships.
+          </p>
+
+          <div class="founder-impact-grid">
+            <div class="impact-stat-card">
+              <div class="stat-icon-box"><i class="fa-solid fa-users"></i></div>
+              <div class="stat-content">
+                <span class="stat-number">600+</span>
+                <span class="stat-label">Student Engineers Reached</span>
+              </div>
+            </div>
+
+            <div class="impact-stat-card">
+              <div class="stat-icon-box"><i class="fa-solid fa-briefcase"></i></div>
+              <div class="stat-content">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">Curated Internships &amp; Hackathons</span>
+              </div>
+            </div>
+
+            <div class="impact-stat-card">
+              <div class="stat-icon-box"><i class="fa-solid fa-compass"></i></div>
+              <div class="stat-content">
+                <span class="stat-number">3+</span>
+                <span class="stat-label">Collegiate Initiatives Led</span>
+              </div>
+            </div>
+
+            <div class="impact-stat-card">
+              <div class="stat-icon-box"><i class="fa-solid fa-handshake-angle"></i></div>
+              <div class="stat-content">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Free &amp; Community-Driven</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="founder-cta-row">
+            <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <i class="fa-brands fa-whatsapp"></i> Join CareerX Community
+            </a>
+            <div class="founder-community-links">
+              <span class="cx-small-label">Join us on:</span>
+              <div class="cx-social-strip">
+                <a href="https://www.instagram.com/careerxorigin/" target="_blank" rel="noopener noreferrer" title="Instagram @careerxorigin" class="cx-mini-link ig">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com/company/careerx-origin" target="_blank" rel="noopener noreferrer" title="LinkedIn CareerX Origin" class="cx-mini-link in">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:careerx.official@gmail.com" title="Email: careerx.official@gmail.com" class="cx-mini-link mail">
+                  <i class="fa-regular fa-envelope"></i>
+                </a>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-regular fa-envelope"></i> Connect with Founder
+            </a>
+          </div>
+
         </div>
 
       </div>
@@ -428,7 +633,6 @@
           <i class="fa-solid fa-route"></i> Career &amp; Education Flow
         </span>
         <h2 class="section-title">Experience &amp; <span class="gradient-text">Academic Journey</span></h2>
-        <p class="section-subtitle">A chronological 3D flow of my leadership, engineering internships, and college education.</p>
       </div>
 
       <div class="journey-flow-centered">
@@ -436,193 +640,298 @@
         <div class="journey-track-wrapper">
           <div class="journey-laser-beam"></div>
 
-          <div class="journey-station station-active">
+          <div class="journey-station station-left station-active">
             <div class="station-node">
               <span class="station-index">01</span>
               <div class="station-radar"></div>
             </div>
+            <div class="station-connector"></div>
             
             <div class="journey-card glass-panel card-3d">
               <div class="journey-card-glow cyan-beam"></div>
               
-              <div class="card-status-row">
-                <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> June 2026 - Present</span>
-                <span class="live-pulse-badge"><span class="pulse-dot"></span> Active &amp; Scaling</span>
-              </div>
-              
-              <div class="role-header">
-                
-                <div class="company-logo-badge cx-logo" title="CareerX Origin Logo">
-                  <span class="logo-letters">CX</span>
+              <div class="card-top-bar">
+                <div class="role-header">
+                  <div class="company-logo-badge cx-logo" title="CareerX Origin">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                      <defs>
+                        <linearGradient id="cxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#38bdf8" />
+                          <stop offset="100%" stop-color="#a855f7" />
+                        </linearGradient>
+                      </defs>
+                      <polygon points="20,4 35,12 35,28 20,36 5,28 5,12" stroke="url(#cxGrad)" stroke-width="2.5" fill="rgba(56, 189, 248, 0.12)" />
+                      <path d="M13 16L18 20L13 24M27 16L22 20L27 24" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="journey-role">Co-Founder &amp; Community Lead</h3>
+                    <h4 class="journey-company"><span class="company-name-highlight">CareerX Origin</span> • Hyderabad</h4>
+                  </div>
                 </div>
-                <div>
-                  <h3 class="journey-role">Co-Founder</h3>
-                  <h4 class="journey-company">
-                    <span class="company-name-highlight">CareerX Origin</span> • Hyderabad, India
-                  </h4>
+
+                <div class="card-status-row">
+                  <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> June 2026 - Present</span>
+                  <span class="live-pulse-badge"><span class="pulse-dot"></span> Active</span>
                 </div>
               </div>
 
               <p class="journey-summary">
-                Co-founded and scaled a student-centric technical community, connecting collegiate developers with real-world hackathons, internships, and skill roadmaps.
+                Co-founded and scaled student technical community, bridging collegiate developers to hackathons and curated internships.
               </p>
 
-              <div class="journey-metrics-row">
-                <div class="metric-pill">
-                  <i class="fa-solid fa-users"></i>
-                  <span><strong>600+</strong> Students Scaled</span>
+              <div class="journey-community-join">
+                <span class="join-badge-label"><i class="fa-solid fa-user-plus"></i> Join:</span>
+                <div class="cx-join-links">
+                  <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" title="WhatsApp Channel" class="cx-pill-link wa">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                  </a>
+                  <a href="https://www.instagram.com/careerxorigin/" target="_blank" rel="noopener noreferrer" title="Instagram @careerxorigin" class="cx-pill-link ig">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                  </a>
+                  <a href="https://www.linkedin.com/company/careerx-origin" target="_blank" rel="noopener noreferrer" title="LinkedIn CareerX Origin" class="cx-pill-link in">
+                    <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                  </a>
+                  <a href="mailto:careerx.official@gmail.com" title="Email CareerX Origin" class="cx-pill-link mail">
+                    <i class="fa-regular fa-envelope"></i> Email
+                  </a>
                 </div>
-                <div class="metric-pill">
-                  <i class="fa-solid fa-briefcase"></i>
-                  <span><strong>100+</strong> Opportunities Curated</span>
+              </div>
+
+              <div class="card-bottom-row">
+                <div class="journey-metrics-row">
+                  <div class="metric-pill"><i class="fa-solid fa-users"></i><span><strong>600+</strong> Students</span></div>
+                  <div class="metric-pill"><i class="fa-solid fa-briefcase"></i><span><strong>100+</strong> Opportunities</span></div>
                 </div>
-                <div class="metric-pill">
-                  <i class="fa-solid fa-handshake-angle"></i>
-                  <span><strong>3+</strong> Community Initiatives</span>
+                <div class="journey-tech-chips">
+                  <span class="tech-chip"><i class="fa-solid fa-people-group"></i> Leadership</span>
+                  <span class="tech-chip"><i class="fa-brands fa-whatsapp"></i> WhatsApp API</span>
+                  <span class="tech-chip"><i class="fa-solid fa-compass"></i> Roadmaps</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="journey-station">
+          <div class="journey-station station-right">
             <div class="station-node">
               <span class="station-index">02</span>
               <div class="station-radar"></div>
             </div>
+            <div class="station-connector"></div>
             
             <div class="journey-card glass-panel card-3d">
               <div class="journey-card-glow green-beam"></div>
               
-              <div class="card-status-row">
-                <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> May 2026 - August 2026</span>
-                <span class="type-pill-badge">Software Internship</span>
+              <div class="card-top-bar">
+                <div class="role-header">
+                  <div class="company-logo-badge uptoskills-logo" title="UptoSkills">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                      <defs>
+                        <linearGradient id="usGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#22c55e" />
+                          <stop offset="100%" stop-color="#06b6d4" />
+                        </linearGradient>
+                      </defs>
+                      <rect x="5" y="5" width="30" height="30" rx="9" stroke="url(#usGrad)" stroke-width="2.5" fill="rgba(34, 197, 94, 0.12)" />
+                      <path d="M12 15L8 20L12 25M28 15L32 20L28 25M22 13L18 27" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="journey-role">Captain &amp; Full Stack Intern</h3>
+                    <h4 class="journey-company"><span class="company-name-highlight">UptoSkills</span> • Hyderabad (Remote)</h4>
+                  </div>
+                </div>
+
+                <div class="card-status-row">
+                  <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> May - Aug 2026 · 4 mos</span>
+                  <span class="type-pill-badge">Dual Role</span>
+                </div>
               </div>
 
-              <div class="role-header">
-                
-                <div class="company-logo-badge uptoskills-logo" title="UptoSkills Logo">
-                  <span class="logo-letters">&lt;US/&gt;</span>
-                </div>
-                <div>
-                  <h3 class="journey-role">Full Stack Development Intern</h3>
-                  <h4 class="journey-company">
-                    <span class="company-name-highlight">UptoSkills</span> • Remote
-                  </h4>
-                </div>
+              <div class="uptoskills-roles-strip">
+                <span class="role-sub-pill captain"><i class="fa-solid fa-crown"></i> Captain (Jul - Aug 2026 · 2 mos)</span>
+                <span class="role-sub-pill dev"><i class="fa-solid fa-code"></i> Full Stack Intern (May - Jul 2026 · 3 mos)</span>
               </div>
 
               <p class="journey-summary">
-                Developed production REST API endpoints with Node.js, Express, and PostgreSQL. Enforced role-based access control and accelerated query response times.
+                Led intern cohort sprints, team coordination, and project execution as Captain while engineering responsive user interfaces and web modules with HTML, Tailwind CSS, and full-stack services.
               </p>
 
-              <div class="journey-metrics-row">
-                <div class="metric-pill">
-                  <i class="fa-solid fa-server"></i>
-                  <span><strong>10+</strong> RESTful API Endpoints</span>
+              <div class="card-bottom-row">
+                <div class="journey-metrics-row">
+                  <div class="metric-pill"><i class="fa-solid fa-crown"></i><span><strong>Captain</strong> Role</span></div>
+                  <div class="metric-pill"><i class="fa-solid fa-clock"></i><span><strong>4 Mos</strong> Tenure</span></div>
                 </div>
-                <div class="metric-pill">
-                  <i class="fa-solid fa-bolt"></i>
-                  <span><strong>15%</strong> Query Optimization</span>
-                </div>
-                <div class="metric-pill">
-                  <i class="fa-solid fa-shield-halved"></i>
-                  <span>RBAC &amp; Validation</span>
+                <div class="journey-tech-chips">
+                  <span class="tech-chip"><i class="fa-solid fa-people-roof"></i> Leadership</span>
+                  <span class="tech-chip"><i class="fa-solid fa-wind"></i> Tailwind CSS</span>
+                  <span class="tech-chip"><i class="fa-brands fa-html5"></i> HTML5</span>
+                  <span class="tech-chip"><i class="fa-brands fa-react"></i> React</span>
+                  <span class="tech-chip"><i class="fa-brands fa-node-js"></i> Node.js</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="journey-station">
+          <div class="journey-station station-left">
             <div class="station-node">
               <span class="station-index">03</span>
               <div class="station-radar"></div>
             </div>
+            <div class="station-connector"></div>
             
             <div class="journey-card glass-panel card-3d">
               <div class="journey-card-glow purple-beam"></div>
               
-              <div class="card-status-row">
-                <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> March 2026 - April 2026</span>
-                <span class="type-pill-badge">Enterprise Simulation</span>
-              </div>
-
-              <div class="role-header">
-                
-                <div class="company-logo-badge jpmc-logo" title="JPMorgan Chase & Co. Logo">
-                  <span class="logo-letters">JPMC</span>
+              <div class="card-top-bar">
+                <div class="role-header">
+                  <div class="company-logo-badge decodelabs-logo" title="Decodelabs">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                      <defs>
+                        <linearGradient id="dlGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#ec4899" />
+                          <stop offset="100%" stop-color="#8b5cf6" />
+                        </linearGradient>
+                      </defs>
+                      <rect x="5" y="5" width="30" height="30" rx="9" stroke="url(#dlGrad)" stroke-width="2.5" fill="rgba(236, 72, 153, 0.12)" />
+                      <path d="M14 15L9 20L14 25M26 15L31 20L26 25M22 13L18 27" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="journey-role">Full Stack Development Intern</h3>
+                    <h4 class="journey-company"><span class="company-name-highlight">Decodelabs</span> • Hyderabad (Remote)</h4>
+                  </div>
                 </div>
-                <div>
-                  <h3 class="journey-role">Software Engineering Program</h3>
-                  <h4 class="journey-company">
-                    <span class="company-name-highlight">JPMorgan Chase &amp; Co.</span> (Forage) • Remote
-                  </h4>
+
+                <div class="card-status-row">
+                  <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> Jun - Jul 2026 · 2 mos</span>
+                  <span class="type-pill-badge">Internship</span>
                 </div>
               </div>
 
               <p class="journey-summary">
-                Implemented Java Spring Boot services and scalable event-driven stream processing pipelines handling heavy enterprise JSON payloads.
+                Architected full-stack modules and database schemas using React.js, Node.js, and MongoDB; engineered optimized REST APIs and dynamic UI components with seamless state management.
               </p>
 
-              <div class="journey-metrics-row">
-                <div class="metric-pill">
-                  <i class="fa-solid fa-gauge-high"></i>
-                  <span><strong>1,000+</strong> Events/min</span>
+              <div class="card-bottom-row">
+                <div class="journey-metrics-row">
+                  <div class="metric-pill"><i class="fa-solid fa-database"></i><span><strong>MongoDB</strong> Schemas</span></div>
+                  <div class="metric-pill"><i class="fa-brands fa-react"></i><span><strong>React.js</strong> Front-End</span></div>
                 </div>
-                <div class="metric-pill">
-                  <i class="fa-solid fa-cubes"></i>
-                  <span>Apache Kafka Stream</span>
-                </div>
-                <div class="metric-pill">
-                  <i class="fa-brands fa-java"></i>
-                  <span>Java &amp; Spring Boot</span>
+                <div class="journey-tech-chips">
+                  <span class="tech-chip"><i class="fa-brands fa-react"></i> React.js</span>
+                  <span class="tech-chip"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+                  <span class="tech-chip"><i class="fa-brands fa-node-js"></i> Node.js</span>
+                  <span class="tech-chip"><i class="fa-solid fa-network-wired"></i> REST APIs</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="journey-station">
+          <div class="journey-station station-right">
             <div class="station-node">
               <span class="station-index">04</span>
               <div class="station-radar"></div>
             </div>
+            <div class="station-connector"></div>
             
             <div class="journey-card glass-panel card-3d">
-              <div class="journey-card-glow gold-beam"></div>
+              <div class="journey-card-glow cyan-beam"></div>
               
-              <div class="card-status-row">
-                <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> 2024 - 2028</span>
-                <span class="type-pill-badge gold">Undergraduate Degree</span>
-              </div>
-
-              <div class="role-header">
-                
-                <div class="company-logo-badge clg-logo" title="Bharat Institute of Engineering and Science">
-                  <i class="fa-solid fa-graduation-cap"></i>
+              <div class="card-top-bar">
+                <div class="role-header">
+                  <div class="company-logo-badge jpmc-logo" title="JPMorgan Chase & Co.">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                      <defs>
+                        <linearGradient id="jpmcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#3b82f6" />
+                          <stop offset="100%" stop-color="#8b5cf6" />
+                        </linearGradient>
+                      </defs>
+                      <polygon points="12,5 28,5 35,12 35,28 28,35 12,35 5,28 5,12" stroke="url(#jpmcGrad)" stroke-width="2.5" fill="rgba(59, 130, 246, 0.12)" />
+                      <path d="M12 16H20M16 16V25M24 16V25M24 20H28" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="journey-role">Software Engineering Virtual Experience</h3>
+                    <h4 class="journey-company"><span class="company-name-highlight">JPMorganChase</span> • Remote</h4>
+                  </div>
                 </div>
-                <div>
-                  <h3 class="journey-role">B.Tech in Computer Science &amp; Engineering</h3>
-                  <h4 class="journey-company">
-                    <span class="company-name-highlight">Bharat Institute of Engineering and Science</span> • Hyderabad, Telangana
-                  </h4>
+
+                <div class="card-status-row">
+                  <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> Mar 2026 · 1 mo</span>
+                  <span class="type-pill-badge">Simulation</span>
                 </div>
               </div>
 
               <p class="journey-summary">
-                Pursuing comprehensive undergraduate coursework in Data Structures, Algorithms, Computer Networks, Operating Systems, and Artificial Intelligence.
+                Completed hands-on engineering simulating enterprise backend workflows: developed Spring Boot REST services for transaction processing, implemented Kafka consumers for event-driven decoupled architecture, and handled JSON serialization.
               </p>
 
-              <div class="journey-metrics-row">
-                <div class="metric-pill gold-pill">
-                  <i class="fa-solid fa-star"></i>
-                  <span><strong>CGPA: 8.95</strong> (Top Academic Rank)</span>
+              <div class="card-bottom-row">
+                <div class="journey-metrics-row">
+                  <div class="metric-pill"><i class="fa-solid fa-server"></i><span>Spring Boot Services</span></div>
+                  <div class="metric-pill"><i class="fa-solid fa-cubes"></i><span>Kafka Event-Driven</span></div>
                 </div>
-                <div class="metric-pill">
-                  <i class="fa-solid fa-book-open"></i>
-                  <span>CSE Core Fundamentals</span>
+                <div class="journey-tech-chips">
+                  <span class="tech-chip"><i class="fa-brands fa-java"></i> Java 17</span>
+                  <span class="tech-chip"><i class="fa-solid fa-leaf"></i> Spring Boot</span>
+                  <span class="tech-chip"><i class="fa-solid fa-gears"></i> Kafka</span>
+                  <span class="tech-chip"><i class="fa-solid fa-network-wired"></i> REST APIs</span>
                 </div>
-                <div class="metric-pill">
-                  <i class="fa-solid fa-award"></i>
-                  <span>Academic Excellence Award</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="journey-station station-left">
+            <div class="station-node">
+              <span class="station-index">05</span>
+              <div class="station-radar"></div>
+            </div>
+            <div class="station-connector"></div>
+            
+            <div class="journey-card glass-panel card-3d">
+              <div class="journey-card-glow gold-beam"></div>
+              
+              <div class="card-top-bar">
+                <div class="role-header">
+                  <div class="company-logo-badge clg-logo" title="Bharat Institute of Engineering and Technology">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                      <defs>
+                        <linearGradient id="bietGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#facc15" />
+                          <stop offset="100%" stop-color="#f97316" />
+                        </linearGradient>
+                      </defs>
+                      <path d="M20 5L33 11V22C33 29 20 35 20 35C20 35 7 29 7 22V11L20 5Z" stroke="url(#bietGrad)" stroke-width="2.5" fill="rgba(250, 204, 21, 0.12)" />
+                      <path d="M13 18L20 14L27 18L20 22L13 18ZM20 22V26M25 20V25" stroke="#facc15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="journey-role">B.Tech in CSE (AI &amp; ML)</h3>
+                    <h4 class="journey-company"><span class="company-name-highlight">Bharat Institute of Eng &amp; Tech</span> • Hyderabad</h4>
+                  </div>
+                </div>
+
+                <div class="card-status-row">
+                  <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> 2024 - 2028</span>
+                  <span class="type-pill-badge gold">CGPA: 8.95</span>
+                </div>
+              </div>
+
+              <p class="journey-summary">
+                Comprehensive coursework in Artificial Intelligence, Machine Learning, Data Structures, Operating Systems, Computer Networks, and Object-Oriented Software Design.
+              </p>
+
+              <div class="card-bottom-row">
+                <div class="journey-metrics-row">
+                  <div class="metric-pill gold-pill"><i class="fa-solid fa-star"></i><span><strong>CGPA: 8.95</strong></span></div>
+                  <div class="metric-pill"><i class="fa-solid fa-award"></i><span>Top Academic Rank</span></div>
+                </div>
+                <div class="journey-tech-chips">
+                  <span class="tech-chip"><i class="fa-solid fa-brain"></i> AI &amp; ML</span>
+                  <span class="tech-chip"><i class="fa-solid fa-sitemap"></i> DSA</span>
+                  <span class="tech-chip"><i class="fa-solid fa-microchip"></i> OS</span>
                 </div>
               </div>
             </div>
@@ -745,7 +1054,7 @@
               </div>
             </div>
 
-            <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" class="contact-item">
+            <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" class="contact-item">
               <div class="contact-item-icon whatsapp">
                 <i class="fa-brands fa-whatsapp"></i>
               </div>
@@ -760,16 +1069,16 @@
           <div class="contact-socials-block">
             <span class="socials-label">Connect with me online:</span>
             <div class="contact-social-icons">
-              <a href="https://github.com/madupojumounika" target="_blank" title="GitHub" class="contact-social-link">
+              <a href="https://github.com/madupojumounika" target="_blank" rel="noopener noreferrer" title="GitHub" class="contact-social-link">
                 <i class="fa-brands fa-github"></i>
               </a>
-              <a href="https://www.linkedin.com/in/mounikamadupoju/" target="_blank" title="LinkedIn" class="contact-social-link">
+              <a href="https://www.linkedin.com/in/mounikamadupoju/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="contact-social-link">
                 <i class="fa-brands fa-linkedin-in"></i>
               </a>
-              <a href="https://x.com/Mouni_Madupoju" target="_blank" title="X (Twitter)" class="contact-social-link">
+              <a href="https://x.com/Mouni_Madupoju" target="_blank" rel="noopener noreferrer" title="X (Twitter)" class="contact-social-link">
                 <i class="fa-brands fa-x-twitter"></i>
               </a>
-              <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" title="WhatsApp Channel" class="contact-social-link whatsapp">
+              <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" title="WhatsApp Channel" class="contact-social-link whatsapp">
                 <i class="fa-brands fa-whatsapp"></i>
               </a>
             </div>
@@ -810,7 +1119,7 @@
               <label for="formMessage">Message</label>
               <div class="input-wrap textarea-wrap">
                 <i class="fa-regular fa-comment-dots"></i>
-                <textarea id="formMessage" name="message" rows="5" placeholder="Hi Mounika, I'd love to connect regarding..." required></textarea>
+                <textarea id="formMessage" name="message" rows="3" placeholder="Hi Mounika, I'd love to connect regarding..." required></textarea>
               </div>
             </div>
 
@@ -831,28 +1140,82 @@
   <footer class="portfolio-footer">
     <div class="footer-container">
       
-      <div class="footer-top">
-        <div class="footer-brand">
-          <span class="footer-name">Mounika Madupoju</span>
-          <p class="footer-tagline">Building a Smarter Tomorrow with Code ✨</p>
+      <div class="footer-main-grid">
+        <div class="footer-col footer-brand-col">
+          <div class="footer-brand-header">
+            <div>
+              <span class="footer-name">Mounika Madupoju</span>
+              <span class="footer-role">Software Engineer (SDE) • Full Stack &amp; AI</span>
+            </div>
+          </div>
+          <p class="footer-tagline">
+            Engineering robust software architectures, scalable full-stack web applications, and intelligent AI platforms.
+          </p>
+          <div class="footer-status-pill">
+            <span class="status-pulse-dot"></span>
+            <span>Open for SDE, Full Stack &amp; AI Roles</span>
+          </div>
         </div>
 
-        <ul class="footer-nav">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#home"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> About</a></li>
+            <li><a href="#skills"><i class="fa-solid fa-chevron-right"></i> Skills</a></li>
+            <li><a href="#projects"><i class="fa-solid fa-chevron-right"></i> Projects</a></li>
+            <li><a href="#founder"><i class="fa-solid fa-chevron-right"></i> CareerX Origin</a></li>
+            <li><a href="#experience"><i class="fa-solid fa-chevron-right"></i> Experience</a></li>
+            <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
 
-        <a href="#home" class="back-to-top" title="Back to top">
-          <i class="fa-solid fa-arrow-up"></i>
-        </a>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Featured Work</h4>
+          <ul class="footer-nav-list">
+            <li><a href="https://paypilot-brown.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> PayPilot AI</a></li>
+            <li><a href="https://github.com/madupojumounika/medlink" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> MedLink AI</a></li>
+            <li><a href="https://lifepilot-alexa-action-agent.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> LifePilot</a></li>
+            <li><a href="https://codementor-ai.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> CodeMentor</a></li>
+            <li><a href="https://www.npmjs.com/package/countro" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Countro (CLI)</a></li>
+            <li><a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> CareerX Origin</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Get In Touch</h4>
+          <p class="footer-connect-desc">Direct communication channels for collaborations, opportunities, and inquiries.</p>
+          <div class="footer-social-strip">
+            <a href="https://github.com/madupojumounika" target="_blank" rel="noopener noreferrer" title="GitHub" class="footer-social-icon">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/mounikamadupoju/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="footer-social-icon linkedin">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://x.com/Mouni_Madupoju" target="_blank" rel="noopener noreferrer" title="X (Twitter)" class="footer-social-icon twitter">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" title="WhatsApp Channel" class="footer-social-icon whatsapp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="mailto:madupojumounika0@gmail.com" title="Email" class="footer-social-icon email">
+              <i class="fa-regular fa-envelope"></i>
+            </a>
+          </div>
+          <div class="footer-location-tag">
+            <i class="fa-solid fa-location-dot"></i> Hyderabad, Telangana, India
+          </div>
+        </div>
       </div>
 
-      <div class="footer-bottom">
-        <p>&copy; 2026 Mounika Madupoju. Designed &amp; Engineered with passion.</p>
-        <p>Hyderabad, Telangana • <a href="mailto:madupojumounika0@gmail.com">madupojumounika0@gmail.com</a></p>
+      <div class="footer-bottom-bar">
+        <div class="footer-copyright">
+          <span>&copy; 2026 Mounika Madupoju. All rights reserved.</span>
+        </div>
+        <a href="#home" class="footer-back-to-top" title="Back to top">
+          <span>Back to top</span>
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
       </div>
 
     </div>
@@ -871,23 +1234,6 @@
       </div>
     </div>
   </div>
-
-  <aside class="bg-helper-panel" id="bgHelperPanel">
-    <button class="bg-helper-toggle" id="bgHelperToggle" title="Background Settings">
-      <i class="fa-solid fa-image"></i>
-    </button>
-    <div class="bg-helper-menu" id="bgHelperMenu">
-      <div class="helper-header">
-        <h4>Background Setup</h4>
-        <span class="helper-badge">Easy Guide</span>
-      </div>
-      <p>Place your background image as:<br><code>assets/images/background.jpg</code></p>
-      <div class="helper-buttons">
-        <button class="helper-btn" id="loadReferenceBtn">View Sample BG</button>
-        <button class="helper-btn" id="resetBgBtn">Neon Theme BG</button>
-      </div>
-    </div>
-  </aside>
 
   <script src="js/main.js"></script>
 </body>
