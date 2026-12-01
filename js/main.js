@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+const initPortfolio = () => {
   const navbar = document.querySelector('.navbar');
   const navItems = document.querySelectorAll('.nav-item');
   const mobileToggle = document.getElementById('mobileToggle');
@@ -222,6 +222,16 @@ document.addEventListener('DOMContentLoaded', () => {
       submitBtn.addEventListener('click', handleFormSend);
     }
     contactForm.addEventListener('submit', handleFormSend);
+    ['formName', 'formEmail', 'formSubject'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            handleFormSend(e);
+          }
+        });
+      }
+    });
   }
 
   if (modalClose && customModal) {
@@ -254,4 +264,10 @@ document.addEventListener('DOMContentLoaded', () => {
       card.style.transform = '';
     });
   });
-});
+};
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initPortfolio);
+} else {
+  initPortfolio();
+}
