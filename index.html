@@ -1227,10 +1227,112 @@
         <div class="footer-copyright">
           <span>&copy; 2026 Mounika Madupoju. All rights reserved.</span>
         </div>
-        <a href="#home" class="footer-back-to-top" title="Back to top">
-          <span>Back to top</span>
-          <i class="fa-solid fa-arrow-up"></i>
-        </a>
+
+        <button type="button" class="footer-rocket-launch" id="rocketLaunchBtn" title="Ignite 3D Rocket &amp; Launch to Top" aria-label="Launch 3D Rocket Back to Top">
+          <div class="rocket-3d-stage" id="rocketStage">
+            <div class="rocket-pad-glow"></div>
+            <div class="rocket-pad-base"></div>
+            <div class="rocket-steam-vents">
+              <span class="steam-wisp wisp-1"></span>
+              <span class="steam-wisp wisp-2"></span>
+              <span class="steam-wisp wisp-3"></span>
+            </div>
+            <div class="rocket-3d-vehicle" id="dockedRocket">
+              <svg class="rocket-real-svg" viewBox="0 0 120 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="hullCyl" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#334155"/>
+                    <stop offset="18%" stop-color="#94a3b8"/>
+                    <stop offset="38%" stop-color="#f8fafc"/>
+                    <stop offset="52%" stop-color="#ffffff"/>
+                    <stop offset="72%" stop-color="#cbd5e1"/>
+                    <stop offset="90%" stop-color="#475569"/>
+                    <stop offset="100%" stop-color="#1e293b"/>
+                  </linearGradient>
+                  <linearGradient id="noseCone" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#0f172a"/>
+                    <stop offset="30%" stop-color="#38bdf8"/>
+                    <stop offset="50%" stop-color="#e0f2fe"/>
+                    <stop offset="75%" stop-color="#0284c7"/>
+                    <stop offset="100%" stop-color="#0c4a6e"/>
+                  </linearGradient>
+                  <linearGradient id="finLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ef4444"/>
+                    <stop offset="45%" stop-color="#b91c1c"/>
+                    <stop offset="100%" stop-color="#450a0a"/>
+                  </linearGradient>
+                  <linearGradient id="finRight" x1="100%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#f87171"/>
+                    <stop offset="40%" stop-color="#dc2626"/>
+                    <stop offset="100%" stop-color="#7f1d1d"/>
+                  </linearGradient>
+                  <linearGradient id="finCenter" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#7f1d1d"/>
+                    <stop offset="45%" stop-color="#f87171"/>
+                    <stop offset="100%" stop-color="#991b1b"/>
+                  </linearGradient>
+                  <linearGradient id="nozzleMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#1c1917"/>
+                    <stop offset="25%" stop-color="#78716c"/>
+                    <stop offset="48%" stop-color="#d6d3d1"/>
+                    <stop offset="75%" stop-color="#57534e"/>
+                    <stop offset="100%" stop-color="#0c0a09"/>
+                  </linearGradient>
+                  <radialGradient id="portholeGlass" cx="35%" cy="32%" r="65%">
+                    <stop offset="0%" stop-color="#ffffff"/>
+                    <stop offset="22%" stop-color="#7dd3fc"/>
+                    <stop offset="60%" stop-color="#0284c7"/>
+                    <stop offset="100%" stop-color="#082f49"/>
+                  </radialGradient>
+                  <linearGradient id="plumeOuter" x1="50%" y1="0%" x2="50%" y2="100%">
+                    <stop offset="0%" stop-color="#fb923c" stop-opacity="0.95"/>
+                    <stop offset="45%" stop-color="#ea580c" stop-opacity="0.75"/>
+                    <stop offset="100%" stop-color="#dc2626" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="plumeCore" x1="50%" y1="0%" x2="50%" y2="100%">
+                    <stop offset="0%" stop-color="#ffffff"/>
+                    <stop offset="35%" stop-color="#fef08a"/>
+                    <stop offset="75%" stop-color="#f97316" stop-opacity="0.7"/>
+                    <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+
+                <g class="rocket-flame-group">
+                  <path class="flame-outer" d="M46 140 Q38 165 60 198 Q82 165 74 140 Z" fill="url(#plumeOuter)"/>
+                  <path class="flame-core" d="M51 140 Q47 158 60 182 Q73 158 69 140 Z" fill="url(#plumeCore)"/>
+                  <ellipse cx="60" cy="148" rx="5" ry="2.5" fill="#ffffff" opacity="0.9"/>
+                  <ellipse cx="60" cy="157" rx="3.5" ry="2" fill="#fef08a" opacity="0.75"/>
+                </g>
+
+                <path d="M42 104 L18 136 L22 142 L43 130 Z" fill="url(#finLeft)"/>
+                <path d="M78 104 L102 136 L98 142 L77 130 Z" fill="url(#finRight)"/>
+
+                <path d="M47 132 L42 143 L78 143 L73 132 Z" fill="url(#nozzleMetal)"/>
+                <ellipse cx="60" cy="143" rx="18" ry="3.2" fill="#1c1917"/>
+                <ellipse cx="60" cy="143" rx="13" ry="2" fill="#f97316" opacity="0.65"/>
+
+                <path d="M60 10 C75 28 82 58 80 104 L76 134 L44 134 L40 104 C38 58 45 28 60 10 Z" fill="url(#hullCyl)"/>
+
+                <path d="M60 10 C68 20 73 32 76 44 C66 47 54 47 44 44 C47 32 52 20 60 10 Z" fill="url(#noseCone)"/>
+                <path d="M44 44 Q60 48 76 44" stroke="#0f172a" stroke-width="1.5" fill="none" opacity="0.6"/>
+                <path d="M41 96 Q60 101 79 96" stroke="#334155" stroke-width="1.2" fill="none" opacity="0.5"/>
+                <path d="M43 122 Q60 127 77 122" stroke="#991b1b" stroke-width="4.5" fill="none" opacity="0.9"/>
+
+                <circle cx="60" cy="70" r="13.5" fill="#1e293b"/>
+                <circle cx="60" cy="70" r="11" fill="#64748b"/>
+                <circle cx="60" cy="70" r="8.5" fill="url(#portholeGlass)"/>
+                <ellipse cx="56.5" cy="66.5" rx="3" ry="1.8" transform="rotate(-30 56.5 66.5)" fill="#ffffff" opacity="0.85"/>
+
+                <path d="M57.5 112 L62.5 112 L63.5 144 L56.5 144 Z" fill="url(#finCenter)"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="rocket-launch-info">
+            <span class="rocket-telemetry">STAGE 01 • READY</span>
+            <span class="rocket-cta-text">Launch to Top <i class="fa-solid fa-rocket"></i></span>
+          </div>
+        </button>
       </div>
 
     </div>
@@ -1249,6 +1351,8 @@
       </div>
     </div>
   </div>
+
+  <canvas id="rocketFxCanvas" class="rocket-fx-canvas" aria-hidden="true"></canvas>
 
   <script type="module" src="js/main.js"></script>
 </body>
