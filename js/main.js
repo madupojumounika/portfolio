@@ -100,11 +100,19 @@ document.addEventListener('DOMContentLoaded', () => {
       const emailInput = document.getElementById('formEmail');
       const subjectInput = document.getElementById('formSubject');
       const messageInput = document.getElementById('formMessage');
+      const keyInput = document.getElementById('web3formsKey');
+      const botCheckInput = document.getElementById('botcheck');
 
       const name = nameInput ? nameInput.value.trim() : '';
       const email = emailInput ? emailInput.value.trim() : '';
       const subject = subjectInput ? subjectInput.value.trim() : '';
       const message = messageInput ? messageInput.value.trim() : '';
+      const accessKey = keyInput ? keyInput.value.trim() : '';
+      const botcheck = botCheckInput ? botCheckInput.checked : false;
+
+      if (botcheck) {
+        return;
+      }
 
       if (!name || !email || !message) {
         formStatus.className = 'form-status error';
@@ -131,7 +139,20 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
+      if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+        formStatus.className = 'form-status error';
+        formStatus.innerHTML = `
+          <div style="display:flex;align-items:center;gap:0.4rem;font-weight:700;">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <span>Access Key Required</span>
+          </div>
+          <div>Web3Forms access key is not configured yet. Please email <a href="mailto:madupojumounika0@gmail.com" style="color: #c084fc; text-decoration: underline; font-weight: 600;">madupojumounika0@gmail.com</a> directly.</div>
+        `;
+        return;
+      }
+
       if (submitBtn) {
+        if (submitBtn.disabled) return;
         submitBtn.disabled = true;
         submitBtn.innerHTML = `<span>Sending Message...</span> <i class="fa-solid fa-spinner fa-spin"></i>`;
       }
@@ -140,27 +161,26 @@ document.addEventListener('DOMContentLoaded', () => {
       formStatus.innerHTML = '';
 
       try {
-        const response = await fetch('https://formsubmit.co/ajax/madupojumounika0@gmail.com', {
+        const response = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
             'Accept': 'application/json'
           },
           body: JSON.stringify({
+            access_key: accessKey,
             name: name,
             email: email,
-            _replyto: email,
-            _subject: `Portfolio Message from ${name}: ${subject || 'New Inquiry'}`,
-            subject: subject || 'Portfolio Inquiry',
-            message: message,
-            _captcha: 'false',
-            _template: 'table'
+            replyto: email,
+            from_name: 'Mounika Portfolio',
+            subject: `Portfolio Message from ${name}: ${subject || 'New Inquiry'}`,
+            message: message
           })
         });
 
         const data = await response.json();
 
-        if (response.ok || data.success === 'true' || data.success === true) {
+        if (response.ok && data.success === true) {
           formStatus.className = 'form-status success';
           formStatus.innerHTML = `
             <div style="display:flex;align-items:center;gap:0.4rem;font-size:0.95rem;font-weight:700;">
