@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mounika Portfolio</title>
+  <meta name="description" content="Interactive orbital trajectory and engineering architecture showcase by Mounika Madupoju.">
+  <meta name="author" content="Mounika Madupoju">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='18' fill='%23344321' stroke='%23D9B978' stroke-width='4'/><path d='M16 47V18L32 35L48 18V47' fill='none' stroke='%23FFF5E8' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="projects-subpage experience-subpage">
+
+  <div class="portfolio-bg" id="portfolioBg">
+    <div class="bg-overlay"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="nav-container">
+
+      <a href="../index.html#home" class="brand-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 32V10L17 23L23 14L32 32" stroke="#fdf4e7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Mounika</span>
+          <span class="brand-title">Developer</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="../index.html#home" class="nav-item">
+          <i class="fa-solid fa-house"></i>
+          <span>Home</span>
+        </a>
+        <a href="../index.html#about" class="nav-item">
+          <i class="fa-regular fa-user"></i>
+          <span>About</span>
+        </a>
+        <a href="../index.html#skills" class="nav-item">
+          <i class="fa-solid fa-code"></i>
+          <span>Skills</span>
+        </a>
+        <a href="projects.html" class="nav-item">
+          <i class="fa-solid fa-diagram-project"></i>
+          <span>Projects</span>
+        </a>
+        <a href="experience.html" class="nav-item active">
+          <i class="fa-solid fa-briefcase"></i>
+          <span>Experience</span>
+        </a>
+        <a href="../index.html#education" class="nav-item">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>Education</span>
+        </a>
+        <a href="../index.html#contact" class="nav-item">
+          <i class="fa-regular fa-envelope"></i>
+          <span>Contact</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../index.html#contact" class="btn-talk" title="Send Email">
+          <span>Let's Talk</span>
+          <i class="fa-solid fa-paper-plane"></i>
+        </a>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="content-section experience-archive-section" id="all-experience">
+    <div class="section-container">
+
+      <div class="ide-topbar-row">
+        <a href="../index.html#about" class="btn-secondary back-home-btn">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>Back to Home</span>
+        </a>
+        <div class="exp-step-controls">
+          <button type="button" class="exp-step-btn" id="expPrevStepBtn" aria-label="Previous experience milestone">
+            <i class="fa-solid fa-chevron-left"></i>
+            <span>Prev</span>
+          </button>
+          <span class="exp-step-counter" id="expStepCounter">01 / 04</span>
+          <button type="button" class="exp-step-btn" id="expNextStepBtn" aria-label="Next experience milestone">
+            <span>Next</span>
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="section-header archive-header">
+        <span class="section-badge">
+          <i class="fa-solid fa-compass"></i> Engineering Trajectory Studio
+        </span>
+        <h1 class="section-title archive-title">Engineering <span class="gradient-text">Experience</span></h1>
+      </div>
+
+      <section class="exp-orbit-console" id="expOrbitConsole">
+
+        <div class="exp-orbit-track" role="tablist" aria-label="Interactive career trajectory stops">
+          <div class="exp-orbit-beam" aria-hidden="true"></div>
+
+          <button type="button" class="exp-orbit-node color-amber is-active" data-exp-station="0" role="tab" aria-selected="true">
+            <span class="orbit-node-ring">01</span>
+            <span class="orbit-node-meta">
+              <strong>CareerX Origin</strong>
+              <small>June 2026 – Present</small>
+            </span>
+          </button>
+
+          <button type="button" class="exp-orbit-node color-olive" data-exp-station="1" role="tab" aria-selected="false">
+            <span class="orbit-node-ring">02</span>
+            <span class="orbit-node-meta">
+              <strong>UptoSkills</strong>
+              <small>May – Aug 2026</small>
+            </span>
+          </button>
+
+          <button type="button" class="exp-orbit-node color-blue" data-exp-station="2" role="tab" aria-selected="false">
+            <span class="orbit-node-ring">03</span>
+            <span class="orbit-node-meta">
+              <strong>Decodelabs</strong>
+              <small>Jun – Jul 2026</small>
+            </span>
+          </button>
+
+          <button type="button" class="exp-orbit-node color-plum" data-exp-station="3" role="tab" aria-selected="false">
+            <span class="orbit-node-ring">04</span>
+            <span class="orbit-node-meta">
+              <strong>JPMorgan Chase &amp; Co.</strong>
+              <small>Mar – Apr 2026</small>
+            </span>
+          </button>
+        </div>
+
+        <div class="exp-studio-split color-amber" id="expStudioSplit" role="tabpanel">
+
+          <div class="exp-brand-poster">
+            <div class="poster-orbital-aura" aria-hidden="true"></div>
+            <div class="poster-top-tags">
+              <span class="poster-badge" id="expPosterMode">ACTIVE FOUNDER</span>
+              <span class="poster-loc" id="expLocation"><i class="fa-solid fa-location-dot"></i> Hyderabad, IN</span>
+            </div>
+
+            <div class="poster-emblem-stage">
+              <div class="poster-emblem-ring">
+                <div class="poster-emblem-core" id="expEmblem">
+                  <i class="fa-solid fa-rocket"></i>
+                </div>
+              </div>
+              <h2 id="expRoleHeading">Co-Founder &amp; Community Lead</h2>
+              <p class="poster-org" id="expOrgTitle">CareerX Origin &bull; June 2026 – Present</p>
+            </div>
+
+            <div class="poster-focus-grid" id="expFocusChips">
+              <span class="impact-chip"><i class="fa-solid fa-users"></i> Technical Community</span>
+              <span class="impact-chip"><i class="fa-solid fa-compass"></i> Developer Roadmaps</span>
+              <span class="impact-chip"><i class="fa-solid fa-handshake"></i> Hackathon Outreach</span>
+            </div>
+          </div>
+
+          <div class="exp-spec-terminal">
+            <div class="spec-term-bar">
+              <div class="ide-dots">
+                <span class="dt-dot r"></span>
+                <span class="dt-dot y"></span>
+                <span class="dt-dot g"></span>
+              </div>
+              <span class="spec-term-file" id="expManifestFile">careerx-origin.manifest.json</span>
+              <span class="spec-status-pill" id="expStepBadge">STOP 01 / 04</span>
+            </div>
+
+            <div class="spec-term-body">
+              <div class="spec-json-header">
+                <span class="spec-key">"architecture_summary"</span><span class="spec-punc">:</span>
+              </div>
+              <p class="spec-summary-text" id="expSpecSummary">
+                Building a developer-first technical ecosystem connecting engineering students with hands-on mentorship, roadmaps, and real hackathon execution.
+              </p>
+
+              <div class="spec-json-header">
+                <span class="spec-key">"key_deliverables"</span><span class="spec-punc">: [</span>
+              </div>
+              <ul class="spec-bullet-list" id="expBulletList">
+                <li>Co-founded and scaled CareerX Origin across collegiate engineering circles, connecting developers to curated internships and hackathons.</li>
+                <li>Spearheaded 3+ student initiatives driving peer code reviews, technical roadmaps, and open-source readiness.</li>
+              </ul>
+              <span class="spec-punc">]</span>
+
+              <div class="spec-footer-stack">
+                <span class="spec-key" id="expStackLabel">"channels_and_links"</span>
+                <div class="dossier-stack-pills" id="expStackRow">
+                  <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" class="cx-pill-link wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                  <a href="https://www.instagram.com/careerxorigin/" target="_blank" rel="noopener noreferrer" class="cx-pill-link ig"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                  <a href="https://www.linkedin.com/company/careerx-origin" target="_blank" rel="noopener noreferrer" class="cx-pill-link in"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+                  <a href="mailto:careerx.official@gmail.com" class="cx-pill-link mail"><i class="fa-regular fa-envelope"></i> Email</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="milestones-ribbon-section exp-certs-block">
+        <div class="ribbon-header">
+          <span class="ribbon-tag"><i class="fa-solid fa-award"></i> Verified Credentials</span>
+          <h2 class="ribbon-title">Honors, Certifications &amp; Hackathon Milestones</h2>
+        </div>
+
+        <div class="milestones-ribbon-grid">
+
+          <div class="milestone-ribbon-card glass-panel card-3d-tilt" data-tilt>
+            <div class="milestone-icon-wrap google">
+              <i class="fa-brands fa-google"></i>
+            </div>
+            <div class="ribbon-card-body">
+              <h4>Google Cloud: ML &amp; AI</h4>
+              <p>Google Cloud &bull; Oct 2026</p>
+              <span class="ribbon-chip">Speech APIs &amp; NLP</span>
+            </div>
+          </div>
+
+          <div class="milestone-ribbon-card glass-panel card-3d-tilt" data-tilt>
+            <div class="milestone-icon-wrap microsoft">
+              <i class="fa-brands fa-microsoft"></i>
+            </div>
+            <div class="ribbon-card-body">
+              <h4>Generative AI in Azure</h4>
+              <p>Microsoft &bull; May 2026</p>
+              <span class="ribbon-chip">Azure AI &amp; Agents</span>
+            </div>
+          </div>
+
+          <div class="milestone-ribbon-card glass-panel card-3d-tilt" data-tilt>
+            <div class="milestone-icon-wrap trophy">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+            <div class="ribbon-card-body">
+              <h4>Smart India Hackathon</h4>
+              <p>Ministry of Education &bull; 2025 &amp; 2026</p>
+              <span class="ribbon-chip">Top 10 Finalist Team</span>
+            </div>
+          </div>
+
+          <div class="milestone-ribbon-card glass-panel card-3d-tilt" data-tilt>
+            <div class="milestone-icon-wrap medal">
+              <i class="fa-solid fa-medal"></i>
+            </div>
+            <div class="ribbon-card-body">
+              <h4>Academic Excellence</h4>
+              <p>BIES Hyderabad &bull; April 2026</p>
+              <span class="ribbon-chip">Rank #1 CGPA: 8.95</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="portfolio-footer real-footer">
+    <div class="footer-container">
+      <div class="real-footer-bottom" style="padding-top:0;border-top:none;">
+        <div class="real-footer-logo-row" style="margin-bottom:0;">
+          <div class="sleek-logo-badge">M</div>
+          <div>
+            <span class="footer-name">Mounika Madupoju</span>
+            <span class="footer-role">Software Engineer (SDE)</span>
+          </div>
+        </div>
+        <div class="sleek-meta-actions">
+          <a href="projects.html" class="btn-secondary">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Projects</span>
+          </a>
+          <a href="../index.html#home" class="btn-primary">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <canvas id="botanicalLeafCanvas" class="botanical-leaf-canvas" aria-hidden="true"></canvas>
+  <script type="module" src="../js/main.js"></script>
+</body>
+</html>

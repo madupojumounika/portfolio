@@ -3,31 +3,93 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mounika Madupoju | Software Engineer (SDE) &amp; Full-Stack Developer</title>
+  <title>Mounika Portfolio</title>
   <meta name="description" content="Portfolio of Mounika Madupoju — Software Engineer (SDE), Full-Stack Developer, and Co-Founder of CareerX Origin. Building intelligent AI platforms and scalable web applications.">
   <meta name="author" content="Mounika Madupoju">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Mounika Madupoju | Software Engineer (SDE) &amp; Full-Stack Developer">
+  <meta property="og:title" content="Mounika Portfolio">
   <meta property="og:description" content="Explore AI platforms, full-stack applications, and tech leadership by Mounika Madupoju. Co-Founder of CareerX Origin.">
   <meta property="og:image" content="assets/images/og-preview.jpg">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Mounika Madupoju | Software Engineer (SDE) &amp; Full-Stack Developer">
+  <meta name="twitter:title" content="Mounika Portfolio">
   <meta name="twitter:description" content="Explore AI platforms, full-stack applications, and tech leadership by Mounika Madupoju. Co-Founder of CareerX Origin.">
   <meta name="twitter:image" content="assets/images/og-preview.jpg">
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💜</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='18' fill='%23344321' stroke='%23D9B978' stroke-width='4'/><path d='M16 47V18L32 35L48 18V47' fill='none' stroke='%23FFF5E8' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <div class="portfolio-loader" id="portfolioLoader" role="dialog" aria-label="Developer Corner Intro">
+    <script>
+      if (window.location.hash && window.location.hash !== '#home') {
+        var el = document.getElementById('portfolioLoader');
+        if (el) el.style.display = 'none';
+      }
+    </script>
+        <div class="loader-corner-bar">
+      <div class="dev404-brand">
+        <span class="dev404-logo-badge">M</span>
+        <span class="dev404-brand-title">Developer Corner</span>
+      </div>
+      <span class="loader-chip-badge" id="loaderMetaPill">
+        <i class="fa-solid fa-circle-nodes"></i>
+        <span id="loaderPct">0%</span>
+      </span>
+    </div>
+
+    <div class="loader-stage-grid">
+      <div class="dev404-terminal loader-terminal">
+        <div class="dev-term-bar">
+          <span class="dt-dot r"></span>
+          <span class="dt-dot y"></span>
+          <span class="dt-dot g"></span>
+          <span class="dt-title">mounika.sh — boot</span>
+        </div>
+        <div class="dev-term-code dev404-code">
+          <div class="loader-line l1"><span class="dt-cmd">&gt; whoami</span></div>
+          <div class="loader-line l2 dt-out">Mounika Madupoju</div>
+
+          <div class="loader-line l3"><span class="dt-cmd">&gt; skills</span></div>
+          <div class="loader-line l4 dt-out">Python | Java | Machine Learning<br>Web Development | Data Science</div>
+
+          <div class="loader-line l5"><span class="dt-cmd">&gt; goal</span></div>
+          <div class="loader-line l6 dt-out">Innovate. Learn. Grow. <span class="dt-cursor">_</span></div>
+        </div>
+      </div>
+
+      <div class="loader-cat-col">
+        <span class="loader-big-code">404</span>
+        <div class="loader-cat-spacer" aria-hidden="true"></div>
+        <h2 class="dev404-heading">Oops! Page not found</h2>
+        <p class="dev404-sub">Looks like this page took a little nap!</p>
+
+        <div class="loader-progress-shell">
+          <div class="loader-spinner-row">
+            <span class="loader-spin-ring" aria-hidden="true"></span>
+            <span class="loader-dots-text" id="loaderDotsText">Loading...</span>
+          </div>
+          <div class="loader-bar-track">
+            <div class="loader-bar-fill" id="loaderBarFill"></div>
+          </div>
+        </div>
+
+        <button type="button" class="dev404-home-btn loader-enter-btn" id="loaderSkipBtn">
+          <span>Enter Portfolio</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
 
   <div class="portfolio-bg" id="portfolioBg">
     <div class="bg-overlay"></div>
@@ -62,6 +124,10 @@
           <i class="fa-solid fa-house"></i>
           <span>Home</span>
         </a>
+        <a href="#about" class="nav-item">
+          <i class="fa-regular fa-user"></i>
+          <span>About</span>
+        </a>
         <a href="#skills" class="nav-item">
           <i class="fa-solid fa-code"></i>
           <span>Skills</span>
@@ -70,13 +136,13 @@
           <i class="fa-solid fa-diagram-project"></i>
           <span>Projects</span>
         </a>
-        <a href="#founder" class="nav-item">
-          <i class="fa-solid fa-crown"></i>
-          <span>Founder</span>
-        </a>
         <a href="#experience" class="nav-item">
-          <i class="fa-regular fa-square-check"></i>
+          <i class="fa-solid fa-briefcase"></i>
           <span>Experience</span>
+        </a>
+        <a href="#education" class="nav-item">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>Education</span>
         </a>
         <a href="#contact" class="nav-item">
           <i class="fa-regular fa-envelope"></i>
@@ -89,7 +155,7 @@
           <span>Let's Talk</span>
           <i class="fa-solid fa-paper-plane"></i>
         </a>
-        
+
         <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -101,10 +167,6 @@
   <main class="hero-section" id="home">
     <div class="hero-container">
 
-      <div class="hero-visual-space">
-        
-      </div>
-
       <div class="hero-content">
 
         <div class="greeting-text">
@@ -113,7 +175,7 @@
         </div>
 
         <h1 class="hero-name">
-          Mounika Madupoju
+          <span class="name-first">Mounika</span> <span class="name-last">Madupoju</span>
         </h1>
 
         <div class="hero-education">
@@ -122,7 +184,7 @@
         </div>
 
         <p class="hero-tagline">
-          Turning Ideas into Intelligent Solutions 🚀
+          Turning Ideas into Intelligent Solutions
         </p>
 
         <div class="hero-cta-group">
@@ -130,7 +192,7 @@
             <span>Explore My Work</span>
             <i class="fa-solid fa-arrow-right"></i>
           </a>
-          
+
           <a href="assets/resume.pdf" download="Mounika_Madupoju_Resume.pdf" target="_blank" class="btn-secondary" id="btnResume">
             <span>Download Resume</span>
             <i class="fa-solid fa-download"></i>
@@ -150,818 +212,787 @@
           <a href="https://x.com/Mouni_Madupoju" target="_blank" rel="noopener noreferrer" class="social-icon-btn twitter" aria-label="X (Twitter)" title="X (Twitter)">
             <i class="fa-brands fa-x-twitter"></i>
           </a>
+          <a href="mailto:madupojumounika0@gmail.com" class="social-icon-btn email" aria-label="Email" title="Email">
+            <i class="fa-regular fa-envelope"></i>
+          </a>
         </div>
 
-        <div class="neon-status-card">
-          <i class="fa-regular fa-star star-icon"></i>
-          <span class="status-text">
-            Building a Smarter Tomorrow<br>with Code ✨
-          </span>
+        <div class="hero-script-note">
+          Dream<br>Build<br>Grow ♡
         </div>
 
       </div>
+
+      <div class="hero-visual-space"></div>
+
     </div>
 
-    <div class="scroll-indicator">
-      <div class="mouse-icon">
-        <div class="mouse-wheel"></div>
-      </div>
-      <span>Scroll to explore</span>
+    <a href="#about" class="scroll-circle-btn" aria-label="Scroll to About">
       <i class="fa-solid fa-arrow-down"></i>
-    </div>
+    </a>
 
   </main>
 
+  <section class="content-section about-botanical-section" id="about">
+    <div class="section-container">
+
+      <div class="about-polaroid-layout">
+        <div class="about-text-col">
+          <span class="section-badge">
+            <i class="fa-regular fa-heart"></i> Get to Know Me ♡
+          </span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <div class="about-sparkle-line" aria-hidden="true"><span></span><i class="line-dot"></i></div>
+
+          <p class="about-desc">
+            I’m a Computer Science <span class="about-hl">(AI &amp; ML)</span> undergraduate passionate about building <span class="about-hl">intelligent products</span> and creating tech that makes a <span class="about-hl">real impact</span>.
+          </p>
+
+          <div class="about-kpi-grid about-kpi-cards">
+            <div class="about-kpi-bubble card-3d-tilt" data-tilt>
+              <span class="kpi-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+              <span class="kpi-num">8.95/10</span>
+              <span class="kpi-label">CGPA</span>
+            </div>
+            <div class="about-kpi-bubble card-3d-tilt" data-tilt>
+              <span class="kpi-icon"><i class="fa-solid fa-arrow-down"></i></span>
+              <span class="kpi-num">700+</span>
+              <span class="kpi-label">NPM Downloads</span>
+            </div>
+            <div class="about-kpi-bubble card-3d-tilt" data-tilt>
+              <span class="kpi-icon"><i class="fa-solid fa-users"></i></span>
+              <span class="kpi-num">600+</span>
+              <span class="kpi-label">CareerX Students</span>
+            </div>
+            <div class="about-kpi-bubble card-3d-tilt" data-tilt>
+              <span class="kpi-icon"><i class="fa-solid fa-trophy"></i></span>
+              <span class="kpi-num">Top 10</span>
+              <span class="kpi-label">SIH Finalist '25 &amp; '26</span>
+            </div>
+          </div>
+
+          <div class="about-cta-strip">
+            <a href="html/experience.html" class="btn-primary">
+              <span>Explore Experience</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>Join CareerX Community</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <div class="cx-social-strip">
+              <a href="https://www.instagram.com/careerxorigin/" target="_blank" rel="noopener noreferrer" title="Instagram @careerxorigin" class="cx-mini-link ig">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="https://www.linkedin.com/company/careerx-origin" target="_blank" rel="noopener noreferrer" title="LinkedIn CareerX Origin" class="cx-mini-link in">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:careerx.official@gmail.com" title="Email: careerx.official@gmail.com" class="cx-mini-link mail">
+                <i class="fa-regular fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+          <div class="about-sparkle-line is-bottom" aria-hidden="true"><i class="line-dot"></i><span></span></div>
+        </div>
+
+        <div class="about-polaroid-col">
+          <div class="polaroid-wrapper">
+            <div class="polaroid-doodle-heart">♡</div>
+            <div class="polaroid-frame card-3d-tilt">
+              <div class="polaroid-photo-box">
+                <img src="assets/images/mounika_founder.jpg" alt="Mounika Madupoju - Software Engineer &amp; Co-Founder" class="polaroid-img" loading="lazy">
+              </div>
+              <div class="polaroid-caption">
+                <span>Co-Founder @ CareerX Origin</span>
+                <span class="polaroid-badge">600+ Members</span>
+              </div>
+            </div>
+            <div class="polaroid-script-quote">
+              Keep Coding...<br>Keep Dreaming... ♡
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
   <section class="content-section" id="skills">
     <div class="section-container">
-      
-      <div class="section-header">
-        <span class="section-badge">
-          <i class="fa-solid fa-code"></i> Technical Stack
-        </span>
-        <h2 class="section-title">Skills &amp; <span class="gradient-text">Technologies</span></h2>
-        <p class="section-subtitle">Languages, frameworks, databases, and AI tooling I utilize to build modern solutions.</p>
+      <div class="skills-showcase-shell">
+        <div class="skills-header-center">
+          <span class="section-badge">
+            <i class="fa-solid fa-code"></i> My Expertise
+          </span>
+          <h2 class="section-title">Tech <span class="gradient-text">Stack</span></h2>
+          <p class="section-subtitle">Hover or tap any symbol to explore languages, full-stack frameworks, cloud platforms, and AI tooling.</p>
+
+          <div class="skills-filter-bar" id="skillsFilterBar" role="tablist" aria-label="Filter tech stack domains">
+            <button type="button" class="skills-filter-pill active" data-stack="all">All Stacks (6)</button>
+            <button type="button" class="skills-filter-pill" data-stack="core">Core &amp; GenAI</button>
+            <button type="button" class="skills-filter-pill" data-stack="web">Web &amp; APIs</button>
+            <button type="button" class="skills-filter-pill" data-stack="infra">Data &amp; Cloud</button>
+          </div>
+        </div>
+
+        <div class="skills-3d-deck skills-deck-wide" id="skills3dDeck">
+
+          <div class="skill-category-card glass-panel theme-languages card-3d-tilt" data-stack="core" data-tilt>
+            <div class="category-header">
+              <div class="category-icon orange"><i class="fa-solid fa-laptop-code"></i></div>
+              <div class="cat-title-wrap">
+                <h3>Programming Languages</h3>
+                <p>Core engineering &amp; DSA</p>
+              </div>
+              <span class="cat-count-pill">5</span>
+            </div>
+            <div class="tech-orb-grid">
+              <button type="button" class="tech-orb" data-tech="Java" aria-label="Java">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12.5 22.8c-2.6.7 1.6 2.1 5 1.5.5-.1 1-.3 1.4-.5-1.1.7-5.9 1.3-6.4-1zm-.4-2.8c-2.9.8 1.8 2.4 6.1 1.6.4-.1.9-.2 1.3-.4-1.3.7-6.7 1.2-7.4-1.2zm6.6-3.7c1.6-1.8-.3-3.6-1.2-4.8-.9-1.2-1.5-2.3.7-4.5-2.6 1.7-3.4 3.4-2.1 5 .9 1.2 1.7 2.5-.1 4.3h2.7zm-3.6-.1c.8-1.5-.3-2.9-1-4-.7-1.1-1-2 .9-3.9-2.3 1.5-2.7 3-1.6 4.4.8 1 1.2 2-.2 3.5h1.9z" fill="#E76F00"/><path d="M22.2 19.6c1.5-.9 2.4-2.1 1.8-3.1-.5-.8-1.8-.8-3-.3v.7c.9-.3 1.8-.2 2 .3.3.6-.4 1.3-1.4 1.9l.6.5zm-11.4 5.9c3.8.5 9.8.3 10.1-.8 0 0-.3.7-3.3 1.1-3.3.5-7.4.4-9.8-.1 0 0 .5.4 3-.2z" fill="#5382A1"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Python" aria-label="Python">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M15.9 4c-5.4 0-5 2.3-5 2.3v2.4h5.1v.8H8.9S5.5 9.1 5.5 14.5s3 5.2 3 5.2h1.8v-2.6s-.1-3 2.9-3h4.9s2.7 0 2.7-2.6V6.8S21.2 4 15.9 4zm-2.8 1.6c.5 0 .9.4.9.9s-.4.9-.9.9-.9-.4-.9-.9.4-.9.9-.9z" fill="#3776AB"/><path d="M16.1 28c5.4 0 5-2.3 5-2.3v-2.4H16v-.8h7.1s3.4.4 3.4-5-3-5.2-3-5.2h-1.8v2.6s.1 3-2.9 3h-4.9s-2.7 0-2.7 2.6v4.7S10.8 28 16.1 28zm2.8-1.6c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9z" fill="#FFD43B"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="JavaScript" aria-label="JavaScript">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="4" fill="#F7DF1E"/><path d="M17.3 23.6c.4.7.9 1.3 1.9 1.3.8 0 1.4-.4 1.4-1 0-.7-.5-.9-1.5-1.3l-.5-.2c-1.5-.6-2.5-1.4-2.5-3.1 0-1.5 1.2-2.7 3-2.7 1.3 0 2.2.4 2.9 1.6l-1.6 1c-.4-.6-.7-.9-1.3-.9-.6 0-1 .4-1 .9 0 .6.4.9 1.3 1.3l.5.2c1.8.8 2.8 1.5 2.8 3.2 0 1.9-1.5 2.9-3.5 2.9-1.9 0-3.2-.9-3.8-2.2l1.9-1zm-6.7.2c.3.5.6 1 1.3 1 .7 0 1.1-.3 1.1-1.3v-6.7h2.1v6.8c0 2.1-1.2 3-3 3-1.6 0-2.6-.8-3.1-1.9l1.6-.9z" fill="#1A1A1A"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="TypeScript" aria-label="TypeScript">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="4" fill="#3178C6"/><path d="M11 16.5H8v-2h8.4v2h-3v8H11v-8zm7.2 6.3c.6.4 1.4.7 2.2.7 1 0 1.5-.4 1.5-1 0-.6-.4-.9-1.5-1.3-1.6-.6-2.5-1.4-2.5-2.8 0-1.6 1.3-2.8 3.4-2.8 1 0 1.9.2 2.5.6l-.6 1.8c-.5-.3-1.2-.5-1.9-.5-.9 0-1.4.4-1.4.9 0 .6.5.9 1.6 1.3 1.7.6 2.5 1.4 2.5 2.9 0 1.7-1.3 2.9-3.6 2.9-1.1 0-2.2-.3-2.8-.7l.6-2z" fill="#FFFFFF"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="C++ & DSA" aria-label="C++ and DSA">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,3 27,9.5 27,22.5 16,29 5,22.5 5,9.5" fill="#00599C"/><path d="M15.8 20.6c-2.7 0-4.8-2-4.8-4.6s2.1-4.6 4.8-4.6c1.8 0 3.3.9 4 2.3l-2 1.1c-.4-.7-1.1-1.2-2-1.2-1.4 0-2.4 1.1-2.4 2.4s1 2.4 2.4 2.4c.9 0 1.6-.5 2-1.2l2 1.1c-.7 1.4-2.2 2.3-4 2.3z" fill="#FFFFFF"/><path d="M21 15h1.5v-1.5h1.2V15H25v1.2h-1.3v1.5h-1.2v-1.5H21V15z" fill="#FFFFFF"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="skill-category-card glass-panel theme-frontend card-3d-tilt" data-stack="web" data-tilt>
+            <div class="category-header">
+              <div class="category-icon cyan"><i class="fa-solid fa-palette"></i></div>
+              <div class="cat-title-wrap">
+                <h3>Frontend Engineering</h3>
+                <p>Reactive UI &amp; design systems</p>
+              </div>
+              <span class="cat-count-pill">5</span>
+            </div>
+            <div class="tech-orb-grid">
+              <button type="button" class="tech-orb" data-tech="React.js" aria-label="React.js">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.4" fill="#61DAFB"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(60 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(120 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Next.js" aria-label="Next.js">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="#111111"/><path d="M11.5 21V11h2l6.2 9.4V11h1.8v11.5h-1.8L13.3 13v8h-1.8z" fill="#FFFFFF"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Tailwind CSS" aria-label="Tailwind CSS">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 9.5c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.9.2 1.6.9 2.3 1.6 1.2 1.2 2.6 2.6 5.5 2.6 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.9-.2-1.6-.9-2.3-1.6-1.2-1.2-2.6-2.6-5.5-2.6zm-6 7.7c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.9.2 1.6.9 2.3 1.6 1.2 1.2 2.6 2.6 5.5 2.6 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.9-.2-1.6-.9-2.3-1.6-1.2-1.2-2.6-2.6-5.5-2.6z" fill="#06B6D4"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="HTML5" aria-label="HTML5">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 4l2 21.5L16 28l9-2.5L27 4H5z" fill="#E34F26"/><path d="M16 26.2l7.3-2 1.7-18.6H16v20.6z" fill="#EF652A"/><path d="M16 14.3h-4.1l-.3-3.1H16V8.1H8.4l.8 9.2H16v-3zm0 8l-3.6-1-.2-2.5H9.2l.4 4.9 6.4 1.8v-3.2z" fill="#EBEBEB"/><path d="M16 14.3v3h3.8l-.4 4-3.4.9v3.2l6.3-1.7.8-9.4H16zm0-6.2v3.1h7.3l.3-3.1H16z" fill="#FFFFFF"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="CSS3" aria-label="CSS3">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 4l2 21.5L16 28l9-2.5L27 4H5z" fill="#1572B6"/><path d="M16 26.2l7.3-2 1.7-18.6H16v20.6z" fill="#33A9DC"/><path d="M16 14.3h-4.2l-.2-3H16V8.2H8.4l.7 9.1H16v-3zm0 8l-3.6-1-.2-2.5H9.2l.4 4.9 6.4 1.8v-3.2z" fill="#EBEBEB"/><path d="M16 14.3v3h3.8l-.4 4-3.4.9v3.2l6.3-1.7.8-9.4H16zm0-6.1v3.1h7.3l.3-3.1H16z" fill="#FFFFFF"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="skill-category-card glass-panel theme-backend card-3d-tilt" data-stack="web" data-tilt>
+            <div class="category-header">
+              <div class="category-icon green"><i class="fa-solid fa-server"></i></div>
+              <div class="cat-title-wrap">
+                <h3>Backend &amp; Architecture</h3>
+                <p>Scalable APIs &amp; streaming</p>
+              </div>
+              <span class="cat-count-pill">5</span>
+            </div>
+            <div class="tech-orb-grid">
+              <button type="button" class="tech-orb" data-tech="Node.js" aria-label="Node.js">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,3 27.5,9.5 27.5,22.5 16,29 4.5,22.5 4.5,9.5" fill="#539E43"/><path d="M16 9l6.5 3.7v7.4L16 23.8l-6.5-3.7v-7.4L16 9z" fill="#FFFFFF" opacity="0.24"/><text x="16" y="19.5" text-anchor="middle" font-size="9.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="#FFFFFF">JS</text></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Express.js" aria-label="Express.js">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="#222222"/><text x="16" y="19.5" text-anchor="middle" font-size="10.5" font-weight="800" font-family="JetBrains Mono, monospace" fill="#FFFFFF">ex</text></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Spring Boot" aria-label="Spring Boot">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,3 27.5,9.5 27.5,22.5 16,29 4.5,22.5 4.5,9.5" fill="#6DB33F"/><circle cx="16" cy="16" r="5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/><line x1="16" y1="8.5" x2="16" y2="15" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Apache Kafka" aria-label="Apache Kafka">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="16" r="3" fill="none" stroke="#231F20" stroke-width="2.2"/><circle cx="21" cy="9" r="2.6" fill="none" stroke="#231F20" stroke-width="2"/><circle cx="21" cy="23" r="2.6" fill="none" stroke="#231F20" stroke-width="2"/><line x1="14.5" y1="14" x2="19" y2="10.6" stroke="#231F20" stroke-width="2"/><line x1="14.5" y1="18" x2="19" y2="21.4" stroke="#231F20" stroke-width="2"/><circle cx="12" cy="8" r="2" fill="#231F20"/><line x1="12" y1="10" x2="12" y2="13" stroke="#231F20" stroke-width="2"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="JWT & RBAC" aria-label="JWT and RBAC">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="#1E1E24"/><path d="M16 6v6m0 8v6M6 16h6m8 0h6m-2.9-7.1l-4.2 4.2m-5.8 5.8l-4.2 4.2m0-14.2l4.2 4.2m5.8 5.8l4.2 4.2" stroke="#D63AFF" stroke-width="2.1" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="skill-category-card glass-panel theme-databases card-3d-tilt" data-stack="infra" data-tilt>
+            <div class="category-header">
+              <div class="category-icon blue"><i class="fa-solid fa-database"></i></div>
+              <div class="cat-title-wrap">
+                <h3>Databases &amp; Storage</h3>
+                <p>SQL, NoSQL &amp; performance</p>
+              </div>
+              <span class="cat-count-pill">4</span>
+            </div>
+            <div class="tech-orb-grid">
+              <button type="button" class="tech-orb" data-tech="PostgreSQL" aria-label="PostgreSQL">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M21.8 7.4c-1.7-.9-3.7-.7-5.8-.1-2.1-.6-4.1-.8-5.8.1-2.7 1.4-3.7 5.2-2.7 8.5.7 2.2 2.2 3.8 4.1 4.2.3 2 .8 4.7 2.6 4.7 1.3 0 1.7-1.6 1.9-3.2.5.1 1 .1 1.5 0 .2 1.6.6 3.2 1.9 3.2 1.8 0 2.3-2.7 2.6-4.7 1.9-.4 3.4-2 4.1-4.2 1-3.3 0-7.1-2.7-8.5z" fill="#336791"/><circle cx="13" cy="13" r="1.3" fill="#FFFFFF"/><circle cx="19" cy="13" r="1.3" fill="#FFFFFF"/><path d="M16 14.5v5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="MongoDB" aria-label="MongoDB">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-3.8 4.6-6.2 9.4-6.2 13.7 0 4.4 2.4 7.7 5.5 9.1l.7 1.8.7-1.8c3.1-1.4 5.5-4.7 5.5-9.1C22.2 13.4 19.8 8.6 16 4z" fill="#47A248"/><path d="M16 4v24.6l.7-1.8c3.1-1.4 5.5-4.7 5.5-9.1C22.2 13.4 19.8 8.6 16 4z" fill="#59B65A"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="MySQL" aria-label="MySQL">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="5" fill="#00758F"/><path d="M9.5 21.5c2.2-5 6.8-9.2 13-9.5-2.6 1.9-4.1 4.2-4.6 6.8 1.5-.6 3-.6 4.6 0-3 1.4-6.3 2.5-13 2.7z" fill="#F29111"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Redis" aria-label="Redis">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,5 28,11 16,17 4,11" fill="#D82C20"/><polygon points="16,13 28,18 16,23 4,18" fill="#A41E11"/><polygon points="16,19 28,24 16,28 4,24" fill="#D82C20"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="skill-category-card glass-panel theme-cloud card-3d-tilt" data-stack="infra" data-tilt>
+            <div class="category-header">
+              <div class="category-icon azure"><i class="fa-solid fa-cloud"></i></div>
+              <div class="cat-title-wrap">
+                <h3>Cloud, DevOps &amp; Tools</h3>
+                <p>Pipelines, containers &amp; deploy</p>
+              </div>
+              <span class="cat-count-pill">7</span>
+            </div>
+            <div class="tech-orb-grid">
+              <button type="button" class="tech-orb" data-tech="Git" aria-label="Git">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6.8" y="6.8" width="18.4" height="18.4" rx="3" transform="rotate(45 16 16)" fill="#F05032"/><circle cx="16" cy="11" r="2" fill="#FFFFFF"/><circle cx="16" cy="21" r="2" fill="#FFFFFF"/><circle cx="21" cy="16" r="2" fill="#FFFFFF"/><line x1="16" y1="11" x2="16" y2="21" stroke="#FFFFFF" stroke-width="2"/><line x1="16" y1="12" x2="21" y2="16" stroke="#FFFFFF" stroke-width="2"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Docker" aria-label="Docker">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="13" width="3.5" height="3" fill="#2496ED"/><rect x="11.5" y="13" width="3.5" height="3" fill="#2496ED"/><rect x="16" y="13" width="3.5" height="3" fill="#2496ED"/><rect x="11.5" y="9" width="3.5" height="3" fill="#2496ED"/><rect x="16" y="9" width="3.5" height="3" fill="#2496ED"/><path d="M4 17h20c2.2 0 3.7-1.4 4.3-3-1-.5-2.1-.3-2.8.5.4-1.2.1-2.6-1-3.3-.8 1-.9 2.2-.3 3.2H4c-.3 4.8 3.2 9.6 10 9.6 6.2 0 11.4-4 13-10H4z" fill="#2496ED"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="AWS" aria-label="AWS">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="5" fill="#232F3E"/><text x="16" y="16.5" text-anchor="middle" font-size="8.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="#FFFFFF">aws</text><path d="M8.5 20.5c4.5 2.8 10.5 2.8 15 0" stroke="#FF9900" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M21.5 18.8l2.3 1.7-1.6 2.2" stroke="#FF9900" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Microsoft Azure" aria-label="Microsoft Azure">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="15.2,5 6.5,24.5 13.5,24.5" fill="#0089D6"/><polygon points="16.4,6.5 25.5,25.5 11.2,25.5 17.4,19 14.5,14.5" fill="#0078D4"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Linux" aria-label="Linux">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="18" rx="8" ry="9" fill="#1D1D1B"/><ellipse cx="16" cy="20" rx="5.2" ry="6" fill="#FFFFFF"/><circle cx="13.5" cy="12" r="1.6" fill="#FFFFFF"/><circle cx="18.5" cy="12" r="1.6" fill="#FFFFFF"/><circle cx="13.8" cy="12.2" r="0.8" fill="#111111"/><circle cx="18.2" cy="12.2" r="0.8" fill="#111111"/><path d="M13 15.2l3 2 3-2-3 3.5-3-3.5z" fill="#FCC624"/><ellipse cx="11.5" cy="26.5" rx="3" ry="1.4" fill="#FCC624"/><ellipse cx="20.5" cy="26.5" rx="3" ry="1.4" fill="#FCC624"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Vercel" aria-label="Vercel">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,5 28,26 4,26" fill="#111111"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Postman" aria-label="Postman">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="#FF6C37"/><path d="M10.5 21.5L21 11m0 0l-5.5 1.5m5.5-1.5l-1.5 5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="skill-category-card glass-panel theme-ai card-3d-tilt" data-stack="core" data-tilt>
+            <div class="category-header">
+              <div class="category-icon magenta"><i class="fa-solid fa-brain"></i></div>
+              <div class="cat-title-wrap">
+                <h3>Generative AI &amp; ML</h3>
+                <p>LLMs, TensorFlow &amp; Agents</p>
+              </div>
+              <span class="cat-count-pill">5</span>
+            </div>
+            <div class="tech-orb-grid">
+              <button type="button" class="tech-orb" data-tech="TensorFlow" aria-label="TensorFlow">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="15.5,4 5,10 5,15.5 12.2,11.4 12.2,27.5 15.5,25.5" fill="#FF6F00"/><polygon points="16.5,4 27,10 27,15.5 19.8,11.4 19.8,15.2 23.5,17.4 23.5,21.8 19.8,19.6 19.8,25.5 16.5,27.5" fill="#FFA800"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Google AI APIs" aria-label="Google AI APIs">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M26.5 16.2c0-.8-.1-1.5-.2-2.2H16v4.3h5.9c-.3 1.4-1.1 2.6-2.3 3.4v2.8h3.7c2.2-2 3.2-5 3.2-8.3z" fill="#4285F4"/><path d="M16 27c3 0 5.4-1 7.2-2.7l-3.7-2.8c-1 .7-2.2 1-3.5 1-2.7 0-5-1.8-5.8-4.3H6.4v2.9C8.2 24.7 11.8 27 16 27z" fill="#34A853"/><path d="M10.2 18.2c-.2-.7-.3-1.4-.3-2.2s.1-1.5.3-2.2v-2.9H6.4C5.5 12.5 5 14.2 5 16s.5 3.5 1.4 5.1l3.8-2.9z" fill="#FBBC05"/><path d="M16 9.5c1.6 0 3 .5 4.2 1.6l3.1-3.1C21.4 6.2 19 5 16 5c-4.2 0-7.8 2.3-9.6 5.9l3.8 2.9c.8-2.5 3.1-4.3 5.8-4.3z" fill="#EA4335"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="LLM Agents" aria-label="LLM Agents">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="#10A37F"/><path d="M16 8.5l6.5 3.7v7.6L16 23.5l-6.5-3.7v-7.6L16 8.5zm0 3v9m-4.5-6.5l9 5m0-5l-9 5" stroke="#FFFFFF" stroke-width="1.6" fill="none"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="GitHub Copilot" aria-label="GitHub Copilot">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="8" width="24" height="16" rx="8" fill="#1F2328"/><circle cx="12" cy="16" r="3" fill="#58A6FF"/><circle cx="20" cy="16" r="3" fill="#58A6FF"/><circle cx="12" cy="16" r="1.2" fill="#FFFFFF"/><circle cx="20" cy="16" r="1.2" fill="#FFFFFF"/></svg>
+              </button>
+              <button type="button" class="tech-orb" data-tech="Prompt Eng" aria-label="Prompt Engineering">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="5" fill="#6D28D9"/><path d="M10 12.5l4.5 3.5-4.5 3.5M16.5 19.5H22" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+              </button>
+            </div>
+          </div>
+
+        </div>
       </div>
-
-      <div class="skills-grid">
-
-        <div class="skill-category-card glass-panel theme-languages">
-          <div class="card-glow languages-glow"></div>
-          <div class="category-header">
-            <div class="category-icon orange">
-              <i class="fa-solid fa-laptop-code"></i>
-            </div>
-            <div>
-              <h3>Programming Languages</h3>
-              <p>Core problem solving &amp; logic</p>
-            </div>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag java"><i class="fa-brands fa-java"></i> Java</span>
-            <span class="skill-tag python"><i class="fa-brands fa-python"></i> Python</span>
-            <span class="skill-tag js"><i class="fa-brands fa-js"></i> JavaScript</span>
-            <span class="skill-tag dsa"><i class="fa-solid fa-terminal"></i> DSA &amp; OOPs</span>
-          </div>
-        </div>
-
-        <div class="skill-category-card glass-panel theme-frontend">
-          <div class="card-glow frontend-glow"></div>
-          <div class="category-header">
-            <div class="category-icon cyan">
-              <i class="fa-brands fa-react"></i>
-            </div>
-            <div>
-              <h3>Frontend Development</h3>
-              <p>Responsive, aesthetic user interfaces</p>
-            </div>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag react"><i class="fa-brands fa-react"></i> React.js</span>
-            <span class="skill-tag tailwind"><i class="fa-solid fa-wind"></i> Tailwind CSS</span>
-            <span class="skill-tag html"><i class="fa-brands fa-html5"></i> HTML5</span>
-            <span class="skill-tag css"><i class="fa-brands fa-css3-alt"></i> Modern CSS3</span>
-            <span class="skill-tag responsive"><i class="fa-solid fa-mobile-screen"></i> Responsive UI</span>
-          </div>
-        </div>
-
-        <div class="skill-category-card glass-panel theme-backend">
-          <div class="card-glow backend-glow"></div>
-          <div class="category-header">
-            <div class="category-icon green">
-              <i class="fa-brands fa-node"></i>
-            </div>
-            <div>
-              <h3>Backend &amp; Architecture</h3>
-              <p>High-performance REST APIs &amp; services</p>
-            </div>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag node"><i class="fa-brands fa-node-js"></i> Node.js</span>
-            <span class="skill-tag express"><i class="fa-solid fa-server"></i> Express.js</span>
-            <span class="skill-tag api"><i class="fa-solid fa-network-wired"></i> RESTful APIs</span>
-            <span class="skill-tag jwt"><i class="fa-solid fa-shield-halved"></i> JWT &amp; RBAC</span>
-            <span class="skill-tag kafka"><i class="fa-solid fa-bolt"></i> Apache Kafka</span>
-          </div>
-        </div>
-
-        <div class="skill-category-card glass-panel theme-databases">
-          <div class="card-glow databases-glow"></div>
-          <div class="category-header">
-            <div class="category-icon blue">
-              <i class="fa-solid fa-database"></i>
-            </div>
-            <div>
-              <h3>Databases &amp; Storage</h3>
-              <p>Relational, NoSQL, and query tuning</p>
-            </div>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag postgres"><i class="fa-solid fa-database"></i> PostgreSQL</span>
-            <span class="skill-tag mongo"><i class="fa-solid fa-leaf"></i> MongoDB</span>
-            <span class="skill-tag mysql"><i class="fa-solid fa-table"></i> MySQL</span>
-            <span class="skill-tag dsa"><i class="fa-solid fa-magnifying-glass-chart"></i> Query Tuning</span>
-          </div>
-        </div>
-
-        <div class="skill-category-card glass-panel theme-cloud">
-          <div class="card-glow cloud-glow"></div>
-          <div class="category-header">
-            <div class="category-icon azure">
-              <i class="fa-solid fa-cloud"></i>
-            </div>
-            <div>
-              <h3>Cloud, DevOps &amp; Tools</h3>
-              <p>Deployment, CI/CD, and pipelines</p>
-            </div>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag git"><i class="fa-brands fa-git-alt"></i> Git &amp; GitHub</span>
-            <span class="skill-tag cicd"><i class="fa-solid fa-infinity"></i> CI/CD</span>
-            <span class="skill-tag aws"><i class="fa-brands fa-aws"></i> AWS</span>
-            <span class="skill-tag azure"><i class="fa-brands fa-microsoft"></i> Azure</span>
-            <span class="skill-tag linux"><i class="fa-brands fa-linux"></i> Linux</span>
-            <span class="skill-tag vercel"><i class="fa-solid fa-rocket"></i> Vercel</span>
-            <span class="skill-tag postman"><i class="fa-solid fa-paper-plane"></i> Postman</span>
-          </div>
-        </div>
-
-        <div class="skill-category-card glass-panel theme-ai">
-          <div class="card-glow ai-glow"></div>
-          <div class="category-header">
-            <div class="category-icon magenta">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
-            </div>
-            <div>
-              <h3>Generative AI &amp; Innovation</h3>
-              <p>LLM integration and intelligent workflows</p>
-            </div>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag llm"><i class="fa-solid fa-robot"></i> LLM Integration</span>
-            <span class="skill-tag chatbot"><i class="fa-solid fa-comments"></i> AI Chatbot Dev</span>
-            <span class="skill-tag prompt"><i class="fa-solid fa-terminal"></i> Prompt Eng</span>
-            <span class="skill-tag google-ai"><i class="fa-brands fa-google"></i> Google AI APIs</span>
-            <span class="skill-tag copilot"><i class="fa-brands fa-github"></i> GitHub Copilot</span>
-          </div>
-        </div>
-
-      </div>
-
     </div>
   </section>
 
   <section class="content-section" id="projects">
     <div class="section-container">
-      
-      <div class="section-header">
-        <span class="section-badge">
-          <i class="fa-solid fa-diagram-project"></i> Portfolio Showcase
-        </span>
-        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
-        <p class="section-subtitle">Real-world AI platforms, full-stack applications, open-source packages, and community initiatives.</p>
+      <div class="projects-storyboard-layout">
+        <div class="projects-intro-col">
+          <span class="section-badge">
+            <i class="fa-solid fa-rocket"></i> My Creations
+          </span>
+          <h2 class="section-title">Featured<br><span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">A showcase of my real-world AI platforms, full-stack applications, and open-source tools.</p>
+          <a href="html/projects.html" class="btn-primary projects-all-btn">
+            <span>View All Projects</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="projects-carousel-col">
+          <div class="projects-carousel-viewport">
+            <div class="projects-grid projects-track" id="projectsTrack">
+
+              <div class="project-card glass-panel card-compact">
+                <div class="project-img-wrapper">
+                  <img src="assets/images/projects/codementor.jpg" alt="CodeMentor" class="project-preview-img" loading="lazy">
+                  <div class="project-img-overlay">
+                    <span class="preview-badge"><i class="fa-solid fa-code"></i> EdTech AI</span>
+                  </div>
+                </div>
+                <h3 class="project-title">CodeMentor</h3>
+                <p class="project-desc">
+                  Interactive AI coding tutor providing real-time debugging, code review, and algorithm guidance.
+                </p>
+                <div class="project-card-footer">
+                  <div class="project-tech-stack">
+                    <button type="button" class="proj-tech-orb" data-tech="React.js" aria-label="React.js">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.4" fill="#61DAFB"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(60 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(120 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="Google AI / GenAI" aria-label="Google AI and GenAI">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M26.5 16.2c0-.8-.1-1.5-.2-2.2H16v4.3h5.9c-.3 1.4-1.1 2.6-2.3 3.4v2.8h3.7c2.2-2 3.2-5 3.2-8.3z" fill="#4285F4"/><path d="M16 27c3 0 5.4-1 7.2-2.7l-3.7-2.8c-1 .7-2.2 1-3.5 1-2.7 0-5-1.8-5.8-4.3H6.4v2.9C8.2 24.7 11.8 27 16 27z" fill="#34A853"/><path d="M10.2 18.2c-.2-.7-.3-1.4-.3-2.2s.1-1.5.3-2.2v-2.9H6.4C5.5 12.5 5 14.2 5 16s.5 3.5 1.4 5.1l3.8-2.9z" fill="#FBBC05"/><path d="M16 9.5c1.6 0 3 .5 4.2 1.6l3.1-3.1C21.4 6.2 19 5 16 5c-4.2 0-7.8 2.3-9.6 5.9l3.8 2.9c.8-2.5 3.1-4.3 5.8-4.3z" fill="#EA4335"/></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="REST APIs" aria-label="REST APIs">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="#FF6C37"/><path d="M10.5 21.5L21 11m0 0l-5.5 1.5m5.5-1.5l-1.5 5.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://github.com/madupojumounika/code-mentor" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://code-mentor-roan.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
+                      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-card glass-panel card-compact">
+                <div class="project-img-wrapper">
+                  <img src="assets/images/projects/paypilot.jpg" alt="PayPilot AI" class="project-preview-img" loading="lazy">
+                  <div class="project-img-overlay">
+                    <span class="preview-badge"><i class="fa-solid fa-robot"></i> AI Agent</span>
+                  </div>
+                </div>
+                <h3 class="project-title">PayPilot AI</h3>
+                <p class="project-desc">
+                  Agentic commerce platform converting natural intent into human-approved checkout workflows.
+                </p>
+                <div class="project-card-footer">
+                  <div class="project-tech-stack">
+                    <button type="button" class="proj-tech-orb" data-tech="React.js" aria-label="React.js">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.4" fill="#61DAFB"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(60 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(120 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="TypeScript" aria-label="TypeScript">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="4" fill="#3178C6"/><path d="M11 16.5H8v-2h8.4v2h-3v8H11v-8zm7.2 6.3c.6.4 1.4.7 2.2.7 1 0 1.5-.4 1.5-1 0-.6-.4-.9-1.5-1.3-1.6-.6-2.5-1.4-2.5-2.8 0-1.6 1.3-2.8 3.4-2.8 1 0 1.9.2 2.5.6l-.6 1.8c-.5-.3-1.2-.5-1.9-.5-.9 0-1.4.4-1.4.9 0 .6.5.9 1.6 1.3 1.7.6 2.5 1.4 2.5 2.9 0 1.7-1.3 2.9-3.6 2.9-1.1 0-2.2-.3-2.8-.7l.6-2z" fill="#FFFFFF"/></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="Node.js" aria-label="Node.js">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,3 27.5,9.5 27.5,22.5 16,29 4.5,22.5 4.5,9.5" fill="#539E43"/><text x="16" y="19.5" text-anchor="middle" font-size="9.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="#FFFFFF">JS</text></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="Express.js" aria-label="Express.js">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="#222222"/><text x="16" y="19.5" text-anchor="middle" font-size="10.5" font-weight="800" font-family="JetBrains Mono, monospace" fill="#FFFFFF">ex</text></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="MongoDB" aria-label="MongoDB">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-3.8 4.6-6.2 9.4-6.2 13.7 0 4.4 2.4 7.7 5.5 9.1l.7 1.8.7-1.8c3.1-1.4 5.5-4.7 5.5-9.1C22.2 13.4 19.8 8.6 16 4z" fill="#47A248"/><path d="M16 4v24.6l.7-1.8c3.1-1.4 5.5-4.7 5.5-9.1C22.2 13.4 19.8 8.6 16 4z" fill="#59B65A"/></svg>
+                    </button>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://github.com/madupojumounika/paypilot" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://paypilot-brown.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
+                      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-card glass-panel card-compact">
+                <div class="project-img-wrapper">
+                  <img src="assets/images/projects/medlink.jpg" alt="MedLink AI" class="project-preview-img" loading="lazy">
+                  <div class="project-img-overlay">
+                    <span class="preview-badge"><i class="fa-solid fa-notes-medical"></i> Healthcare AI</span>
+                  </div>
+                </div>
+                <h3 class="project-title">MedLink AI</h3>
+                <p class="project-desc">
+                  AI-assisted hospital referral &amp; triage platform with 3-role RBAC and smart hospital matching.
+                </p>
+                <div class="project-card-footer">
+                  <div class="project-tech-stack">
+                    <button type="button" class="proj-tech-orb" data-tech="MongoDB" aria-label="MongoDB">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-3.8 4.6-6.2 9.4-6.2 13.7 0 4.4 2.4 7.7 5.5 9.1l.7 1.8.7-1.8c3.1-1.4 5.5-4.7 5.5-9.1C22.2 13.4 19.8 8.6 16 4z" fill="#47A248"/><path d="M16 4v24.6l.7-1.8c3.1-1.4 5.5-4.7 5.5-9.1C22.2 13.4 19.8 8.6 16 4z" fill="#59B65A"/></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="React.js" aria-label="React.js">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.4" fill="#61DAFB"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(60 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(120 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="Node.js" aria-label="Node.js">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,3 27.5,9.5 27.5,22.5 16,29 4.5,22.5 4.5,9.5" fill="#539E43"/><text x="16" y="19.5" text-anchor="middle" font-size="9.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="#FFFFFF">JS</text></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="Python" aria-label="Python">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M15.9 4c-5.4 0-5 2.3-5 2.3v2.4h5.1v.8H8.9S5.5 9.1 5.5 14.5s3 5.2 3 5.2h1.8v-2.6s-.1-3 2.9-3h4.9s2.7 0 2.7-2.6V6.8S21.2 4 15.9 4zm-2.8 1.6c.5 0 .9.4.9.9s-.4.9-.9.9-.9-.4-.9-.9.4-.9.9-.9z" fill="#3776AB"/><path d="M16.1 28c5.4 0 5-2.3 5-2.3v-2.4H16v-.8h7.1s3.4.4 3.4-5-3-5.2-3-5.2h-1.8v2.6s.1 3-2.9 3h-4.9s-2.7 0-2.7 2.6v4.7S10.8 28 16.1 28zm2.8-1.6c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9z" fill="#FFD43B"/></svg>
+                    </button>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://github.com/madupojumounika/medlink" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://medlink-nine-iota.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
+                      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-card glass-panel card-compact">
+                <div class="project-img-wrapper">
+                  <img src="assets/images/projects/flavorhaven.jpg" alt="Flavor Haven" class="project-preview-img" loading="lazy">
+                  <div class="project-img-overlay">
+                    <span class="preview-badge"><i class="fa-solid fa-utensils"></i> Full Stack</span>
+                  </div>
+                </div>
+                <h3 class="project-title">Flavor Haven</h3>
+                <p class="project-desc">
+                  Modern culinary web app with dynamic menus, interactive showcases, and online table reservations.
+                </p>
+                <div class="project-card-footer">
+                  <div class="project-tech-stack">
+                    <button type="button" class="proj-tech-orb" data-tech="React.js" aria-label="React.js">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.4" fill="#61DAFB"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(60 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(120 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="Tailwind CSS" aria-label="Tailwind CSS">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 9.5c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.9.2 1.6.9 2.3 1.6 1.2 1.2 2.6 2.6 5.5 2.6 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.9-.2-1.6-.9-2.3-1.6-1.2-1.2-2.6-2.6-5.5-2.6zm-6 7.7c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.9.2 1.6.9 2.3 1.6 1.2 1.2 2.6 2.6 5.5 2.6 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.9-.2-1.6-.9-2.3-1.6-1.2-1.2-2.6-2.6-5.5-2.6z" fill="#06B6D4"/></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="JavaScript" aria-label="JavaScript">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="4" fill="#F7DF1E"/><path d="M17.3 23.6c.4.7.9 1.3 1.9 1.3.8 0 1.4-.4 1.4-1 0-.7-.5-.9-1.5-1.3l-.5-.2c-1.5-.6-2.5-1.4-2.5-3.1 0-1.5 1.2-2.7 3-2.7 1.3 0 2.2.4 2.9 1.6l-1.6 1c-.4-.6-.7-.9-1.3-.9-.6 0-1 .4-1 .9 0 .6.4.9 1.3 1.3l.5.2c1.8.8 2.8 1.5 2.8 3.2 0 1.9-1.5 2.9-3.5 2.9-1.9 0-3.2-.9-3.8-2.2l1.9-1zm-6.7.2c.3.5.6 1 1.3 1 .7 0 1.1-.3 1.1-1.3v-6.7h2.1v6.8c0 2.1-1.2 3-3 3-1.6 0-2.6-.8-3.1-1.9l1.6-.9z" fill="#1A1A1A"/></svg>
+                    </button>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://github.com/madupojumounika/Flavor-Haven" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://flavor-haven-eta.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
+                      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-card glass-panel card-compact">
+                <div class="project-img-wrapper">
+                  <img src="assets/images/projects/countro.jpg" alt="Countro" class="project-preview-img" loading="lazy">
+                  <div class="project-img-overlay">
+                    <span class="preview-badge"><i class="fa-solid fa-terminal"></i> 700+ Downloads</span>
+                  </div>
+                </div>
+                <h3 class="project-title">Countro - Node.js CLI Utility</h3>
+                <p class="project-desc">
+                  Published open-source CLI on npm (700+ downloads) for fast file analysis &amp; tree inspection.
+                </p>
+                <div class="project-card-footer">
+                  <div class="project-tech-stack">
+                    <button type="button" class="proj-tech-orb" data-tech="Node.js" aria-label="Node.js">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,3 27.5,9.5 27.5,22.5 16,29 4.5,22.5 4.5,9.5" fill="#539E43"/><text x="16" y="19.5" text-anchor="middle" font-size="9.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="#FFFFFF">JS</text></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="NPM Package" aria-label="NPM Package">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="8" width="24" height="16" rx="3" fill="#CB3837"/><path d="M8.5 20v-8h5v8h-1.6v-6h-1.8v6H8.5zm6.5 0v-8h4.5v6h-2.5v2H15zm2-3.5h1v-3h-1v3zm3.5 3.5v-8H25v8h-1.4v-6.2h-.9V20h-1.3v-6.2h-.9V20h-1z" fill="#FFFFFF"/></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="CLI Terminal" aria-label="CLI Terminal">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="5" fill="#1F2328"/><path d="M9.5 12l4.5 4-4.5 4M15.5 20H22" stroke="#4ADE80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                    </button>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://github.com/KatapallyVivek/countro-cli" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.npmjs.com/package/countro" target="_blank" rel="noopener noreferrer" title="NPM Package" class="proj-icon-link npm-link">
+                      <i class="fa-brands fa-npm"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-card glass-panel card-compact">
+                <div class="project-img-wrapper">
+                  <img src="assets/images/projects/lifepilot.jpg" alt="LifePilot" class="project-preview-img" loading="lazy">
+                  <div class="project-img-overlay">
+                    <span class="preview-badge"><i class="fa-solid fa-bullseye"></i> Voice AI</span>
+                  </div>
+                </div>
+                <h3 class="project-title">LifePilot</h3>
+                <p class="project-desc">
+                  Personal AI action agent with Alexa voice support turning daily goals into approved routines.
+                </p>
+                <div class="project-card-footer">
+                  <div class="project-tech-stack">
+                    <button type="button" class="proj-tech-orb" data-tech="React.js" aria-label="React.js">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.4" fill="#61DAFB"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(60 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/><ellipse cx="16" cy="16" rx="11.5" ry="4.4" transform="rotate(120 16 16)" stroke="#087EA4" stroke-width="1.6" fill="none"/></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="Node.js" aria-label="Node.js">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,3 27.5,9.5 27.5,22.5 16,29 4.5,22.5 4.5,9.5" fill="#539E43"/><text x="16" y="19.5" text-anchor="middle" font-size="9.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif" fill="#FFFFFF">JS</text></svg>
+                    </button>
+                    <button type="button" class="proj-tech-orb" data-tech="Amazon Alexa" aria-label="Amazon Alexa">
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="#00CAFF"/><circle cx="16" cy="16" r="6.5" fill="none" stroke="#FFFFFF" stroke-width="2.4"/><path d="M16 24.5a8.5 8.5 0 0 1-5-1.6" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+                    </button>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://github.com/madupojumounika/lifepilot-alexa-action-agent" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://lifepilot-alexa-action-agent.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
+                      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="projects-carousel-controls">
+            <button type="button" class="proj-nav-btn" id="projPrevBtn" aria-label="Previous projects">
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+            <button type="button" class="proj-nav-btn" id="projNextBtn" aria-label="Next projects">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <a href="html/projects.html" class="proj-more-text-link">See all 6 projects &amp; full details &rarr;</a>
+          </div>
+        </div>
       </div>
-
-      <div class="projects-grid">
-
-        <div class="project-card glass-panel card-compact">
-          <div class="project-img-wrapper">
-            <img src="assets/images/projects/flavorhaven.jpg" alt="Flavor Haven" class="project-preview-img" loading="lazy">
-            <div class="project-img-overlay">
-              <span class="preview-badge"><i class="fa-solid fa-utensils"></i> Food &amp; Recipes</span>
-            </div>
-          </div>
-          <div class="project-header">
-            <div class="project-type-badge more-badge">Full Stack • Web App</div>
-            <div class="project-links">
-              <a href="https://github.com/madupojumounika/Flavor-Haven" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-              <a href="https://flavor-haven-eta.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">Flavor Haven</h3>
-          <p class="project-desc">
-            Modern culinary restaurant web app with dynamic dietary menus, interactive showcases, and real-time online table reservations.
-          </p>
-          <div class="project-highlights">
-            <span><i class="fa-solid fa-utensils"></i> Interactive menus &amp; reservation workflow</span>
-            <span><i class="fa-solid fa-calendar-check"></i> Fully responsive modern dining UI</span>
-          </div>
-          <div class="project-tech-stack">
-            <span class="tech-pill">React</span>
-            <span class="tech-pill">Tailwind CSS</span>
-            <span class="tech-pill">JavaScript</span>
-            <span class="tech-pill">Vercel</span>
-          </div>
-        </div>
-
-        <div class="project-card glass-panel card-compact">
-          <div class="project-img-wrapper">
-            <img src="assets/images/projects/medlink.jpg" alt="MedLink AI" class="project-preview-img" loading="lazy">
-            <div class="project-img-overlay">
-              <span class="preview-badge"><i class="fa-solid fa-notes-medical"></i> Healthcare AI</span>
-            </div>
-          </div>
-          <div class="project-header">
-            <div class="project-type-badge featured">Featured • Healthcare AI</div>
-            <div class="project-links">
-              <a href="https://github.com/madupojumounika/medlink" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-              <a href="https://medlink-nine-iota.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">MedLink AI</h3>
-          <p class="project-desc">
-            AI-assisted hospital referral and triage platform built with MERN and Python. Features role-based access control across 3 roles and automated hospital routing.
-          </p>
-          <div class="project-highlights">
-            <span><i class="fa-solid fa-user-shield"></i> Multi-Role RBAC (Patients, Doctors, Admins)</span>
-            <span><i class="fa-solid fa-heart-pulse"></i> AI symptom triage &amp; hospital match engine</span>
-          </div>
-          <div class="project-tech-stack">
-            <span class="tech-pill">React</span>
-            <span class="tech-pill">Node.js</span>
-            <span class="tech-pill">Express</span>
-            <span class="tech-pill">MongoDB</span>
-            <span class="tech-pill">Python</span>
-            <span class="tech-pill">JWT</span>
-          </div>
-        </div>
-
-        <div class="project-card glass-panel card-compact">
-          <div class="project-img-wrapper">
-            <img src="assets/images/projects/paypilot.jpg" alt="PayPilot AI" class="project-preview-img" loading="lazy">
-            <div class="project-img-overlay">
-              <span class="preview-badge"><i class="fa-solid fa-robot"></i> AI FinTech</span>
-            </div>
-          </div>
-          <div class="project-header">
-            <div class="project-type-badge featured">Featured • AI Agent</div>
-            <div class="project-links">
-              <a href="https://github.com/madupojumounika/paypilot" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-              <a href="https://paypilot-brown.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">PayPilot AI</h3>
-          <p class="project-desc">
-            Intelligent commerce platform with human-controlled payments. Converts high-level user purchase requests into structured, verified transaction workflows.
-          </p>
-          <div class="project-highlights">
-            <span><i class="fa-solid fa-shield-halved"></i> Human-in-the-loop authorization</span>
-            <span><i class="fa-solid fa-cart-shopping"></i> Smart cart intent parsing &amp; budget tracking</span>
-          </div>
-          <div class="project-tech-stack">
-            <span class="tech-pill">Next.js</span>
-            <span class="tech-pill">React</span>
-            <span class="tech-pill">AI Agents</span>
-            <span class="tech-pill">Tailwind CSS</span>
-            <span class="tech-pill">Vercel</span>
-          </div>
-        </div>
-
-        <div class="project-card glass-panel card-compact">
-          <div class="project-img-wrapper">
-            <img src="assets/images/projects/countro.jpg" alt="Countro" class="project-preview-img" loading="lazy">
-            <div class="project-img-overlay">
-              <span class="preview-badge"><i class="fa-solid fa-terminal"></i> CLI Utility</span>
-            </div>
-          </div>
-          <div class="project-header">
-            <div class="project-type-badge os-badge">Open Source • CLI Utility</div>
-            <div class="project-links">
-              <a href="https://github.com/KatapallyVivek/countro-cli" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-              <a href="https://www.npmjs.com/package/countro" target="_blank" rel="noopener noreferrer" title="NPM Package" class="proj-icon-link npm-link">
-                <i class="fa-brands fa-npm"></i>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">Countro - Node.js CLI Utility</h3>
-          <p class="project-desc">
-            Published open-source CLI utility on npm with <strong>700+ downloads</strong>. Offers fast directory file analysis, tree visualizations, and file operations.
-          </p>
-          <div class="project-highlights">
-            <span><i class="fa-solid fa-download"></i> 700+ Verified NPM Downloads</span>
-            <span><i class="fa-solid fa-folder-tree"></i> Interactive tree &amp; file CRUD operations</span>
-          </div>
-          <div class="project-tech-stack">
-            <span class="tech-pill">Node.js</span>
-            <span class="tech-pill">Commander.js</span>
-            <span class="tech-pill">NPM</span>
-            <span class="tech-pill">CLI Automation</span>
-            <span class="tech-pill">JavaScript</span>
-          </div>
-        </div>
-
-        <div class="project-card glass-panel card-compact">
-          <div class="project-img-wrapper">
-            <img src="assets/images/projects/codementor.jpg" alt="CodeMentor" class="project-preview-img" loading="lazy">
-            <div class="project-img-overlay">
-              <span class="preview-badge"><i class="fa-solid fa-code"></i> EdTech AI</span>
-            </div>
-          </div>
-          <div class="project-header">
-            <div class="project-type-badge featured">Featured • EdTech AI</div>
-            <div class="project-links">
-              <a href="https://github.com/madupojumounika/code-mentor" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-              <a href="https://code-mentor-roan.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">CodeMentor</h3>
-          <p class="project-desc">
-            Interactive AI programming tutor providing real-time code analysis, step-by-step algorithmic guidance, and structured debugging across programming concepts.
-          </p>
-          <div class="project-highlights">
-            <span><i class="fa-solid fa-bug-slash"></i> Real-time code analysis &amp; debugging</span>
-            <span><i class="fa-solid fa-brain"></i> Step-by-step programming concept mentoring</span>
-          </div>
-          <div class="project-tech-stack">
-            <span class="tech-pill">React</span>
-            <span class="tech-pill">JavaScript</span>
-            <span class="tech-pill">Generative AI</span>
-            <span class="tech-pill">REST APIs</span>
-            <span class="tech-pill">CSS3</span>
-          </div>
-        </div>
-
-        <div class="project-card glass-panel card-compact">
-          <div class="project-img-wrapper">
-            <img src="assets/images/projects/lifepilot.jpg" alt="LifePilot" class="project-preview-img" loading="lazy">
-            <div class="project-img-overlay">
-              <span class="preview-badge"><i class="fa-solid fa-bullseye"></i> Goal Planning</span>
-            </div>
-          </div>
-          <div class="project-header">
-            <div class="project-type-badge featured">Featured • Productivity AI</div>
-            <div class="project-links">
-              <a href="https://github.com/madupojumounika/lifepilot-alexa-action-agent" target="_blank" rel="noopener noreferrer" title="GitHub Repository" class="proj-icon-link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-              <a href="https://lifepilot-alexa-action-agent.vercel.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-icon-link">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">LifePilot</h3>
-          <p class="project-desc">
-            Personal AI action agent integrated with Alexa voice capabilities. Breaks down high-level user goals into approved, tracked daily routines.
-          </p>
-          <div class="project-highlights">
-            <span><i class="fa-solid fa-microphone"></i> Alexa voice action agent integration</span>
-            <span><i class="fa-solid fa-list-check"></i> Goal decomposition &amp; approval tracking</span>
-          </div>
-          <div class="project-tech-stack">
-            <span class="tech-pill">React</span>
-            <span class="tech-pill">Node.js</span>
-            <span class="tech-pill">Alexa Skills</span>
-            <span class="tech-pill">AI Agents</span>
-            <span class="tech-pill">REST APIs</span>
-          </div>
-        </div>
-
-      </div>
-  </section>
-
-
-  <section class="content-section" id="founder">
-    <div class="section-container">
-      
-      <div class="section-header">
-        <span class="section-badge">
-          <i class="fa-solid fa-crown"></i> Leadership &amp; Community
-        </span>
-        <h2 class="section-title">Co-Founder &amp; <span class="gradient-text">Community Lead</span></h2>
-        <p class="section-subtitle">Spearheading CareerX Origin — Empowering collegiate engineers with opportunities, technical roadmaps, and peer mentorship.</p>
-      </div>
-
-      <div class="founder-showcase-card glass-panel">
-        
-        <div class="founder-portrait-col">
-          <div class="founder-image-frame">
-            <img src="assets/images/mounika_founder.jpg" alt="Mounika Madupoju - Co-Founder of CareerX Origin" class="founder-portrait-img" loading="lazy">
-            <div class="floating-founder-tag top-left">
-              <i class="fa-solid fa-crown"></i> Co-Founder
-            </div>
-            <div class="floating-founder-tag bottom-right">
-              <i class="fa-brands fa-whatsapp"></i> 600+ Members
-            </div>
-          </div>
-        </div>
-
-        <div class="founder-content-col">
-          <div class="founder-tag-row">
-            <span class="founder-pill"><i class="fa-solid fa-bolt"></i> CareerX Origin</span>
-            <span class="founder-pill live"><span class="pulse-dot"></span> Active Leadership</span>
-          </div>
-
-          <h3 class="founder-heading">Building the Future of Collegiate Tech Communities</h3>
-          
-          <p class="founder-lead-text">
-            Co-founded and scaled <strong>CareerX Origin</strong> into a thriving student-first technical ecosystem. Connecting ambitious college students with industry-grade roadmaps, hackathon teams, and curated technical internships.
-          </p>
-
-          <div class="founder-impact-grid">
-            <div class="impact-stat-card">
-              <div class="stat-icon-box"><i class="fa-solid fa-users"></i></div>
-              <div class="stat-content">
-                <span class="stat-number">600+</span>
-                <span class="stat-label">Student Engineers Reached</span>
-              </div>
-            </div>
-
-            <div class="impact-stat-card">
-              <div class="stat-icon-box"><i class="fa-solid fa-briefcase"></i></div>
-              <div class="stat-content">
-                <span class="stat-number">100+</span>
-                <span class="stat-label">Curated Internships &amp; Hackathons</span>
-              </div>
-            </div>
-
-            <div class="impact-stat-card">
-              <div class="stat-icon-box"><i class="fa-solid fa-compass"></i></div>
-              <div class="stat-content">
-                <span class="stat-number">3+</span>
-                <span class="stat-label">Collegiate Initiatives Led</span>
-              </div>
-            </div>
-
-            <div class="impact-stat-card">
-              <div class="stat-icon-box"><i class="fa-solid fa-handshake-angle"></i></div>
-              <div class="stat-content">
-                <span class="stat-number">100%</span>
-                <span class="stat-label">Free &amp; Community-Driven</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="founder-cta-row">
-            <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              <i class="fa-brands fa-whatsapp"></i> Join CareerX Community
-            </a>
-            <div class="founder-community-links">
-              <span class="cx-small-label">Join us on:</span>
-              <div class="cx-social-strip">
-                <a href="https://www.instagram.com/careerxorigin/" target="_blank" rel="noopener noreferrer" title="Instagram @careerxorigin" class="cx-mini-link ig">
-                  <i class="fa-brands fa-instagram"></i>
-                </a>
-                <a href="https://www.linkedin.com/company/careerx-origin" target="_blank" rel="noopener noreferrer" title="LinkedIn CareerX Origin" class="cx-mini-link in">
-                  <i class="fa-brands fa-linkedin-in"></i>
-                </a>
-                <a href="mailto:careerx.official@gmail.com" title="Email: careerx.official@gmail.com" class="cx-mini-link mail">
-                  <i class="fa-regular fa-envelope"></i>
-                </a>
-              </div>
-            </div>
-            <a href="#contact" class="btn btn-secondary">
-              <i class="fa-regular fa-envelope"></i> Connect with Founder
-            </a>
-          </div>
-
-        </div>
-
-      </div>
-
     </div>
   </section>
 
   <section class="content-section" id="experience">
     <div class="section-container">
-      
-      <div class="section-header">
-        <span class="section-badge">
-          <i class="fa-solid fa-route"></i> Career &amp; Education Flow
-        </span>
-        <h2 class="section-title">Experience &amp; <span class="gradient-text">Academic Journey</span></h2>
+      <div class="exp-hub-shell">
+        <div class="exp-header-center">
+          <span class="section-badge">
+            <i class="fa-solid fa-briefcase"></i> Industry &amp; Leadership
+          </span>
+          <h2 class="section-title">Engineering <span class="gradient-text">Experience</span></h2>
+          <p class="section-subtitle">Proven execution across backend APIs, full-stack sprints, event streaming, and developer community growth.</p>
+        </div>
+
+        <div class="exp-cards-grid">
+
+          <article class="exp-glass-card glass-panel card-3d-tilt is-featured theme-amber" data-tilt>
+            <div class="exp-card-top">
+              <div class="exp-logo-badge cx">
+                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <polygon points="20,4 35,12 35,28 20,36 5,28 5,12" stroke="#47562d" stroke-width="2.5" fill="rgba(71,86,45,0.12)"/>
+                  <path d="M13 16L18 20L13 24M27 16L22 20L27 24" stroke="#2b1d14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="exp-role-meta">
+                <span class="exp-tenure-badge live"><span class="pulse-dot"></span> June 2026 – Present</span>
+                <h3>Co-Founder &amp; Community Lead</h3>
+                <p class="exp-org">CareerX Origin &bull; Hyderabad</p>
+              </div>
+            </div>
+            <div class="exp-impact-chips">
+              <span class="impact-chip"><i class="fa-solid fa-users"></i> 600+ Engineers</span>
+              <span class="impact-chip"><i class="fa-solid fa-briefcase"></i> 100+ Opportunities</span>
+            </div>
+            <p class="exp-brief">Scaled a technical student community connecting collegiate engineers to hackathons, roadmaps, and curated internships.</p>
+            <div class="exp-card-bottom">
+              <div class="cx-join-links">
+                <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" class="cx-pill-link wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://www.instagram.com/careerxorigin/" target="_blank" rel="noopener noreferrer" class="cx-pill-link ig"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                <a href="https://www.linkedin.com/company/careerx-origin" target="_blank" rel="noopener noreferrer" class="cx-pill-link in"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-glass-card glass-panel card-3d-tilt theme-olive" data-tilt>
+            <div class="exp-card-top">
+              <div class="exp-logo-badge uptoskills">
+                <i class="fa-solid fa-crown"></i>
+              </div>
+              <div class="exp-role-meta">
+                <span class="exp-tenure-badge">May – Aug 2026 &bull; 4 mos</span>
+                <h3>Captain &amp; Full Stack Development Intern</h3>
+                <p class="exp-org">UptoSkills &bull; Remote</p>
+              </div>
+            </div>
+            <div class="exp-impact-chips">
+              <span class="impact-chip"><i class="fa-solid fa-code-branch"></i> 10+ RBAC REST APIs</span>
+              <span class="impact-chip"><i class="fa-solid fa-bolt"></i> 15% Faster Queries</span>
+            </div>
+            <p class="exp-brief">Led cohort sprints as Captain while engineering validated REST APIs, database optimizations, and responsive Tailwind UI modules.</p>
+            <div class="exp-card-bottom">
+              <div class="exp-tech-row">
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">Express</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">React</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-glass-card glass-panel card-3d-tilt theme-blue" data-tilt>
+            <div class="exp-card-top">
+              <div class="exp-logo-badge decodelabs">
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <div class="exp-role-meta">
+                <span class="exp-tenure-badge">Jun – Jul 2026 &bull; 2 mos</span>
+                <h3>Full Stack Development Intern</h3>
+                <p class="exp-org">Decodelabs &bull; Remote</p>
+              </div>
+            </div>
+            <div class="exp-impact-chips">
+              <span class="impact-chip"><i class="fa-solid fa-database"></i> MongoDB Schemas</span>
+              <span class="impact-chip"><i class="fa-brands fa-react"></i> MERN Modules</span>
+            </div>
+            <p class="exp-brief">Architected production MERN features with optimized REST endpoints, structured MongoDB schemas, and clean React state management.</p>
+            <div class="exp-card-bottom">
+              <div class="exp-tech-row">
+                <span class="tech-pill">React.js</span>
+                <span class="tech-pill">MongoDB</span>
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">REST APIs</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-glass-card glass-panel card-3d-tilt theme-plum" data-tilt>
+            <div class="exp-card-top">
+              <div class="exp-logo-badge jpmc">
+                <i class="fa-solid fa-building-columns"></i>
+              </div>
+              <div class="exp-role-meta">
+                <span class="exp-tenure-badge">Mar – Apr 2026 &bull; Virtual</span>
+                <h3>SWE Virtual Experience Program</h3>
+                <p class="exp-org">JPMorgan Chase &amp; Co. (Forage) &bull; Remote</p>
+              </div>
+            </div>
+            <div class="exp-impact-chips">
+              <span class="impact-chip"><i class="fa-solid fa-cubes"></i> 1,000+ Kafka Events/Min</span>
+              <span class="impact-chip"><i class="fa-brands fa-java"></i> Spring Boot REST</span>
+            </div>
+            <p class="exp-brief">Engineered Java Spring Boot backend services integrating 3+ components via Apache Kafka event-driven architecture &amp; JSON serialization.</p>
+            <div class="exp-card-bottom">
+              <div class="exp-tech-row">
+                <span class="tech-pill">Java 17</span>
+                <span class="tech-pill">Spring Boot</span>
+                <span class="tech-pill">Kafka</span>
+                <span class="tech-pill">JSON APIs</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
       </div>
+    </div>
+  </section>
 
-      <div class="journey-flow-centered">
-        
-        <div class="journey-track-wrapper">
-          <div class="journey-laser-beam"></div>
+  <section class="content-section" id="education">
+    <div class="section-container">
+      <div class="education-centered-shell">
+        <div class="education-center-header">
+          <span class="section-badge">
+            <i class="fa-solid fa-graduation-cap"></i> Academic Path
+          </span>
+          <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+          <p class="section-subtitle">Tap any milestone along the path to view subjects and academic details.</p>
+        </div>
 
-          <div class="journey-station station-left station-active">
-            <div class="station-node">
-              <span class="station-index">01</span>
-              <div class="station-radar"></div>
-            </div>
-            <div class="station-connector"></div>
-            
-            <div class="journey-card glass-panel card-3d">
-              <div class="journey-card-glow cyan-beam"></div>
-              
-              <div class="card-top-bar">
-                <div class="role-header">
-                  <div class="company-logo-badge cx-logo" title="CareerX Origin">
-                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
-                      <defs>
-                        <linearGradient id="cxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                          <stop offset="0%" stop-color="#38bdf8" />
-                          <stop offset="100%" stop-color="#a855f7" />
-                        </linearGradient>
-                      </defs>
-                      <polygon points="20,4 35,12 35,28 20,36 5,28 5,12" stroke="url(#cxGrad)" stroke-width="2.5" fill="rgba(56, 189, 248, 0.12)" />
-                      <path d="M13 16L18 20L13 24M27 16L22 20L27 24" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 class="journey-role">Co-Founder &amp; Community Lead</h3>
-                    <h4 class="journey-company"><span class="company-name-highlight">CareerX Origin</span> • Hyderabad</h4>
-                  </div>
-                </div>
+        <div class="edu-orbit-timeline" id="eduOrbitTimeline">
 
-                <div class="card-status-row">
-                  <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> June 2026 - Present</span>
-                  <span class="live-pulse-badge"><span class="pulse-dot"></span> Active</span>
-                </div>
+          <div class="edu-milestone is-expanded color-amber" tabindex="0">
+            <div class="edu-orb-badge"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="edu-milestone-main">
+              <div class="edu-row-head">
+                <span class="edu-year-tag">2024 – 2028 (Present)</span>
+                <span class="edu-score-pill">CGPA: 8.95 / 10</span>
               </div>
-
-              <p class="journey-summary">
-                Co-founded and scaled student technical community, bridging collegiate developers to hackathons and curated internships.
-              </p>
-
-              <div class="journey-community-join">
-                <span class="join-badge-label"><i class="fa-solid fa-user-plus"></i> Join:</span>
-                <div class="cx-join-links">
-                  <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" title="WhatsApp Channel" class="cx-pill-link wa">
-                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
-                  </a>
-                  <a href="https://www.instagram.com/careerxorigin/" target="_blank" rel="noopener noreferrer" title="Instagram @careerxorigin" class="cx-pill-link ig">
-                    <i class="fa-brands fa-instagram"></i> Instagram
-                  </a>
-                  <a href="https://www.linkedin.com/company/careerx-origin" target="_blank" rel="noopener noreferrer" title="LinkedIn CareerX Origin" class="cx-pill-link in">
-                    <i class="fa-brands fa-linkedin-in"></i> LinkedIn
-                  </a>
-                  <a href="mailto:careerx.official@gmail.com" title="Email CareerX Origin" class="cx-pill-link mail">
-                    <i class="fa-regular fa-envelope"></i> Email
-                  </a>
-                </div>
-              </div>
-
-              <div class="card-bottom-row">
-                <div class="journey-metrics-row">
-                  <div class="metric-pill"><i class="fa-solid fa-users"></i><span><strong>600+</strong> Students</span></div>
-                  <div class="metric-pill"><i class="fa-solid fa-briefcase"></i><span><strong>100+</strong> Opportunities</span></div>
-                </div>
-                <div class="journey-tech-chips">
-                  <span class="tech-chip"><i class="fa-solid fa-people-group"></i> Leadership</span>
-                  <span class="tech-chip"><i class="fa-brands fa-whatsapp"></i> WhatsApp API</span>
-                  <span class="tech-chip"><i class="fa-solid fa-compass"></i> Roadmaps</span>
-                </div>
+              <h3>Bachelor of Technology in CSE (AI &amp; ML)</h3>
+              <p class="edu-inst">Bharat Institute of Engineering and Science, Hyderabad</p>
+              <div class="edu-progress-line"><span style="width: 89.5%;"></span></div>
+              <div class="edu-course-pills">
+                <span>Artificial Intelligence</span>
+                <span>Machine Learning</span>
+                <span>Data Structures</span>
+                <span>DBMS &amp; OS</span>
               </div>
             </div>
           </div>
 
-          <div class="journey-station station-right">
-            <div class="station-node">
-              <span class="station-index">02</span>
-              <div class="station-radar"></div>
-            </div>
-            <div class="station-connector"></div>
-            
-            <div class="journey-card glass-panel card-3d">
-              <div class="journey-card-glow green-beam"></div>
-              
-              <div class="card-top-bar">
-                <div class="role-header">
-                  <div class="company-logo-badge uptoskills-logo" title="UptoSkills">
-                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
-                      <defs>
-                        <linearGradient id="usGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                          <stop offset="0%" stop-color="#22c55e" />
-                          <stop offset="100%" stop-color="#06b6d4" />
-                        </linearGradient>
-                      </defs>
-                      <rect x="5" y="5" width="30" height="30" rx="9" stroke="url(#usGrad)" stroke-width="2.5" fill="rgba(34, 197, 94, 0.12)" />
-                      <path d="M12 15L8 20L12 25M28 15L32 20L28 25M22 13L18 27" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 class="journey-role">Captain &amp; Full Stack Intern</h3>
-                    <h4 class="journey-company"><span class="company-name-highlight">UptoSkills</span> • Hyderabad (Remote)</h4>
-                  </div>
-                </div>
-
-                <div class="card-status-row">
-                  <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> May - Aug 2026 · 4 mos</span>
-                  <span class="type-pill-badge">Dual Role</span>
-                </div>
+          <div class="edu-milestone color-olive" tabindex="0">
+            <div class="edu-orb-badge"><i class="fa-solid fa-atom"></i></div>
+            <div class="edu-milestone-main">
+              <div class="edu-row-head">
+                <span class="edu-year-tag">Intermediate &bull; Class XI – XII</span>
+                <span class="edu-score-pill">975 / 1000</span>
               </div>
-
-              <div class="uptoskills-roles-strip">
-                <span class="role-sub-pill captain"><i class="fa-solid fa-crown"></i> Captain (Jul - Aug 2026 · 2 mos)</span>
-                <span class="role-sub-pill dev"><i class="fa-solid fa-code"></i> Full Stack Intern (May - Jul 2026 · 3 mos)</span>
-              </div>
-
-              <p class="journey-summary">
-                Led intern cohort sprints, team coordination, and project execution as Captain while engineering responsive user interfaces and web modules with HTML, Tailwind CSS, and full-stack services.
-              </p>
-
-              <div class="card-bottom-row">
-                <div class="journey-metrics-row">
-                  <div class="metric-pill"><i class="fa-solid fa-crown"></i><span><strong>Captain</strong> Role</span></div>
-                  <div class="metric-pill"><i class="fa-solid fa-clock"></i><span><strong>4 Mos</strong> Tenure</span></div>
-                </div>
-                <div class="journey-tech-chips">
-                  <span class="tech-chip"><i class="fa-solid fa-people-roof"></i> Leadership</span>
-                  <span class="tech-chip"><i class="fa-solid fa-wind"></i> Tailwind CSS</span>
-                  <span class="tech-chip"><i class="fa-brands fa-html5"></i> HTML5</span>
-                  <span class="tech-chip"><i class="fa-brands fa-react"></i> React</span>
-                  <span class="tech-chip"><i class="fa-brands fa-node-js"></i> Node.js</span>
-                </div>
+              <h3>Intermediate — Mathematics, Physics &amp; Chemistry</h3>
+              <p class="edu-inst">Sahithi Junior College</p>
+              <div class="edu-progress-line"><span style="width: 97.5%;"></span></div>
+              <div class="edu-course-pills">
+                <span>Mathematics</span>
+                <span>Physics</span>
+                <span>Chemistry</span>
+                <span>97.5% Aggregate</span>
               </div>
             </div>
           </div>
 
-          <div class="journey-station station-left">
-            <div class="station-node">
-              <span class="station-index">03</span>
-              <div class="station-radar"></div>
-            </div>
-            <div class="station-connector"></div>
-            
-            <div class="journey-card glass-panel card-3d">
-              <div class="journey-card-glow purple-beam"></div>
-              
-              <div class="card-top-bar">
-                <div class="role-header">
-                  <div class="company-logo-badge decodelabs-logo" title="Decodelabs">
-                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
-                      <defs>
-                        <linearGradient id="dlGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                          <stop offset="0%" stop-color="#ec4899" />
-                          <stop offset="100%" stop-color="#8b5cf6" />
-                        </linearGradient>
-                      </defs>
-                      <rect x="5" y="5" width="30" height="30" rx="9" stroke="url(#dlGrad)" stroke-width="2.5" fill="rgba(236, 72, 153, 0.12)" />
-                      <path d="M14 15L9 20L14 25M26 15L31 20L26 25M22 13L18 27" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 class="journey-role">Full Stack Development Intern</h3>
-                    <h4 class="journey-company"><span class="company-name-highlight">Decodelabs</span> • Hyderabad (Remote)</h4>
-                  </div>
-                </div>
-
-                <div class="card-status-row">
-                  <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> Jun - Jul 2026 · 2 mos</span>
-                  <span class="type-pill-badge">Internship</span>
-                </div>
+          <div class="edu-milestone color-blue" tabindex="0">
+            <div class="edu-orb-badge"><i class="fa-solid fa-school"></i></div>
+            <div class="edu-milestone-main">
+              <div class="edu-row-head">
+                <span class="edu-year-tag">Secondary School &bull; SSC</span>
+                <span class="edu-score-pill">GPA: 9.8 / 10</span>
               </div>
-
-              <p class="journey-summary">
-                Architected full-stack modules and database schemas using React.js, Node.js, and MongoDB; engineered optimized REST APIs and dynamic UI components with seamless state management.
-              </p>
-
-              <div class="card-bottom-row">
-                <div class="journey-metrics-row">
-                  <div class="metric-pill"><i class="fa-solid fa-database"></i><span><strong>MongoDB</strong> Schemas</span></div>
-                  <div class="metric-pill"><i class="fa-brands fa-react"></i><span><strong>React.js</strong> Front-End</span></div>
-                </div>
-                <div class="journey-tech-chips">
-                  <span class="tech-chip"><i class="fa-brands fa-react"></i> React.js</span>
-                  <span class="tech-chip"><i class="fa-solid fa-leaf"></i> MongoDB</span>
-                  <span class="tech-chip"><i class="fa-brands fa-node-js"></i> Node.js</span>
-                  <span class="tech-chip"><i class="fa-solid fa-network-wired"></i> REST APIs</span>
-                </div>
+              <h3>High School Education</h3>
+              <p class="edu-inst">Vashista Model High School</p>
+              <div class="edu-progress-line"><span style="width: 98%;"></span></div>
+              <div class="edu-course-pills">
+                <span>9.8 / 10 GPA</span>
+                <span>Academic Distinction</span>
+                <span>Mathematics &amp; Science</span>
               </div>
             </div>
           </div>
 
-          <div class="journey-station station-right">
-            <div class="station-node">
-              <span class="station-index">04</span>
-              <div class="station-radar"></div>
-            </div>
-            <div class="station-connector"></div>
-            
-            <div class="journey-card glass-panel card-3d">
-              <div class="journey-card-glow cyan-beam"></div>
-              
-              <div class="card-top-bar">
-                <div class="role-header">
-                  <div class="company-logo-badge jpmc-logo" title="JPMorgan Chase & Co.">
-                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
-                      <defs>
-                        <linearGradient id="jpmcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                          <stop offset="0%" stop-color="#3b82f6" />
-                          <stop offset="100%" stop-color="#8b5cf6" />
-                        </linearGradient>
-                      </defs>
-                      <polygon points="12,5 28,5 35,12 35,28 28,35 12,35 5,28 5,12" stroke="url(#jpmcGrad)" stroke-width="2.5" fill="rgba(59, 130, 246, 0.12)" />
-                      <path d="M12 16H20M16 16V25M24 16V25M24 20H28" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 class="journey-role">Software Engineering Virtual Experience</h3>
-                    <h4 class="journey-company"><span class="company-name-highlight">JPMorganChase</span> • Remote</h4>
-                  </div>
-                </div>
-
-                <div class="card-status-row">
-                  <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> Mar 2026 · 1 mo</span>
-                  <span class="type-pill-badge">Simulation</span>
-                </div>
+          <div class="edu-milestone color-plum" tabindex="0">
+            <div class="edu-orb-badge"><i class="fa-solid fa-trophy"></i></div>
+            <div class="edu-milestone-main">
+              <div class="edu-row-head">
+                <span class="edu-year-tag">Academic Honors</span>
+                <span class="edu-score-pill">Rank #1</span>
               </div>
-
-              <p class="journey-summary">
-                Completed hands-on engineering simulating enterprise backend workflows: developed Spring Boot REST services for transaction processing, implemented Kafka consumers for event-driven decoupled architecture, and handled JSON serialization.
-              </p>
-
-              <div class="card-bottom-row">
-                <div class="journey-metrics-row">
-                  <div class="metric-pill"><i class="fa-solid fa-server"></i><span>Spring Boot Services</span></div>
-                  <div class="metric-pill"><i class="fa-solid fa-cubes"></i><span>Kafka Event-Driven</span></div>
-                </div>
-                <div class="journey-tech-chips">
-                  <span class="tech-chip"><i class="fa-brands fa-java"></i> Java 17</span>
-                  <span class="tech-chip"><i class="fa-solid fa-leaf"></i> Spring Boot</span>
-                  <span class="tech-chip"><i class="fa-solid fa-gears"></i> Kafka</span>
-                  <span class="tech-chip"><i class="fa-solid fa-network-wired"></i> REST APIs</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="journey-station station-left">
-            <div class="station-node">
-              <span class="station-index">05</span>
-              <div class="station-radar"></div>
-            </div>
-            <div class="station-connector"></div>
-            
-            <div class="journey-card glass-panel card-3d">
-              <div class="journey-card-glow gold-beam"></div>
-              
-              <div class="card-top-bar">
-                <div class="role-header">
-                  <div class="company-logo-badge clg-logo" title="Bharat Institute of Engineering and Technology">
-                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
-                      <defs>
-                        <linearGradient id="bietGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                          <stop offset="0%" stop-color="#facc15" />
-                          <stop offset="100%" stop-color="#f97316" />
-                        </linearGradient>
-                      </defs>
-                      <path d="M20 5L33 11V22C33 29 20 35 20 35C20 35 7 29 7 22V11L20 5Z" stroke="url(#bietGrad)" stroke-width="2.5" fill="rgba(250, 204, 21, 0.12)" />
-                      <path d="M13 18L20 14L27 18L20 22L13 18ZM20 22V26M25 20V25" stroke="#facc15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 class="journey-role">B.Tech in CSE (AI &amp; ML)</h3>
-                    <h4 class="journey-company"><span class="company-name-highlight">Bharat Institute of Eng &amp; Tech</span> • Hyderabad</h4>
-                  </div>
-                </div>
-
-                <div class="card-status-row">
-                  <span class="journey-date-badge"><i class="fa-regular fa-calendar"></i> 2024 - 2028</span>
-                  <span class="type-pill-badge gold">CGPA: 8.95</span>
-                </div>
-              </div>
-
-              <p class="journey-summary">
-                Comprehensive coursework in Artificial Intelligence, Machine Learning, Data Structures, Operating Systems, Computer Networks, and Object-Oriented Software Design.
-              </p>
-
-              <div class="card-bottom-row">
-                <div class="journey-metrics-row">
-                  <div class="metric-pill gold-pill"><i class="fa-solid fa-star"></i><span><strong>CGPA: 8.95</strong></span></div>
-                  <div class="metric-pill"><i class="fa-solid fa-award"></i><span>Top Academic Rank</span></div>
-                </div>
-                <div class="journey-tech-chips">
-                  <span class="tech-chip"><i class="fa-solid fa-brain"></i> AI &amp; ML</span>
-                  <span class="tech-chip"><i class="fa-solid fa-sitemap"></i> DSA</span>
-                  <span class="tech-chip"><i class="fa-solid fa-microchip"></i> OS</span>
-                </div>
+              <h3>Academic Excellence &amp; SIH Top 10 Finalist</h3>
+              <p class="edu-inst">Highest Cohort CGPA (8.95) &bull; Smart India Hackathon 2025 &amp; 2026</p>
+              <div class="edu-progress-line"><span style="width: 100%;"></span></div>
+              <div class="edu-course-pills">
+                <span>Cohort Rank #1</span>
+                <span>SIH Top 10 (2025 &amp; 2026)</span>
+                <span>Google Cloud ML &amp; AI</span>
+                <span>Azure GenAI</span>
               </div>
             </div>
           </div>
 
         </div>
 
+        <div class="education-center-cta">
+          <button type="button" class="btn-primary journey-know-btn" id="journeyKnowBtn" aria-expanded="false">
+            <span>Know More</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
       </div>
 
-      <div class="milestones-ribbon-section">
+      <div class="milestones-ribbon-section journey-drawer" id="journeyCredentialsDrawer" hidden>
         <div class="ribbon-header">
-          <span class="ribbon-tag"><i class="fa-solid fa-award"></i> Verified Credentials</span>
+          <span class="ribbon-tag"><i class="fa-solid fa-award"></i> Academic Honors &amp; Credentials</span>
           <h3 class="ribbon-title">Honors, Certifications &amp; Awards</h3>
         </div>
 
         <div class="milestones-ribbon-grid">
-          
+
           <div class="milestone-ribbon-card glass-panel card-3d-tilt" data-tilt>
             <div class="milestone-icon-wrap google">
               <i class="fa-brands fa-google"></i>
@@ -1001,7 +1032,7 @@
             </div>
             <div class="ribbon-card-body">
               <h4>Academic Excellence</h4>
-              <p>BIES Hyderabad • April 2026</p>
+              <p>Bharat Institute of Eng &amp; Science • April 2026</p>
               <span class="ribbon-chip">Rank #1 CGPA: 8.95</span>
             </div>
           </div>
@@ -1012,31 +1043,16 @@
     </div>
   </section>
 
-    </div>
-  </section>
-
-    </div>
-  </section>
-
   <section class="content-section" id="contact">
     <div class="section-container">
-      
-      <div class="section-header">
-        <span class="section-badge">
-          <i class="fa-regular fa-envelope"></i> Get In Touch
-        </span>
-        <h2 class="section-title">Let's Build Something <span class="gradient-text">Exceptional</span></h2>
-        <p class="section-subtitle">Have a project, role, or collaboration in mind? Drop me a message below!</p>
-      </div>
+      <div class="contact-grid contact-storyboard-grid">
 
-      <div class="contact-grid">
+        <div class="contact-info-col">
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="contact-card-subtitle">Have an engineering role, project collaboration, or technical inquiry? Let's talk!</p>
 
-        <div class="contact-info-card glass-panel">
-          <h3 class="contact-card-title">Contact Information</h3>
-          <p class="contact-card-subtitle">I'm always open to discussing new opportunities, full-stack projects, or community partnerships.</p>
-          
           <div class="contact-methods">
-            
+
             <a href="mailto:madupojumounika0@gmail.com" class="contact-item">
               <div class="contact-item-icon email">
                 <i class="fa-regular fa-envelope"></i>
@@ -1078,47 +1094,27 @@
             </a>
 
           </div>
-
-          <div class="contact-socials-block">
-            <span class="socials-label">Connect with me online:</span>
-            <div class="contact-social-icons">
-              <a href="https://github.com/madupojumounika" target="_blank" rel="noopener noreferrer" title="GitHub" class="contact-social-link">
-                <i class="fa-brands fa-github"></i>
-              </a>
-              <a href="https://www.linkedin.com/in/mounikamadupoju/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="contact-social-link">
-                <i class="fa-brands fa-linkedin-in"></i>
-              </a>
-              <a href="https://x.com/Mouni_Madupoju" target="_blank" rel="noopener noreferrer" title="X (Twitter)" class="contact-social-link">
-                <i class="fa-brands fa-x-twitter"></i>
-              </a>
-              <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" title="WhatsApp Channel" class="contact-social-link whatsapp">
-                <i class="fa-brands fa-whatsapp"></i>
-              </a>
-            </div>
-          </div>
         </div>
 
-        <div class="contact-form-card glass-panel">
+        <div class="contact-form-card glass-panel card-3d-tilt" data-tilt>
           <h3 class="form-title">Send a Message</h3>
-          
+
           <form id="contactForm" class="contact-form" onsubmit="return false;">
             <input type="hidden" id="web3formsKey" name="access_key" value="57e319bb-9ab5-4e72-b7b0-22a623452ae6">
             <input type="checkbox" id="botcheck" name="botcheck" style="display: none;">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="formName">Your Name</label>
-                <div class="input-wrap">
-                  <i class="fa-regular fa-user"></i>
-                  <input type="text" id="formName" name="name" placeholder="Your Name" required>
-                </div>
+            <div class="form-group">
+              <label for="formName">Your Name</label>
+              <div class="input-wrap">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" id="formName" name="name" placeholder="Your Name" required>
               </div>
+            </div>
 
-              <div class="form-group">
-                <label for="formEmail">Your Email</label>
-                <div class="input-wrap">
-                  <i class="fa-regular fa-envelope"></i>
-                  <input type="email" id="formEmail" name="email" placeholder="name@example.com" required>
-                </div>
+            <div class="form-group">
+              <label for="formEmail">Your Email</label>
+              <div class="input-wrap">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" id="formEmail" name="email" placeholder="Your Email" required>
               </div>
             </div>
 
@@ -1126,7 +1122,7 @@
               <label for="formSubject">Subject</label>
               <div class="input-wrap">
                 <i class="fa-solid fa-tag"></i>
-                <input type="text" id="formSubject" name="subject" placeholder="Project Inquiry / Job Opportunity" required>
+                <input type="text" id="formSubject" name="subject" placeholder="Subject / Opportunity" required>
               </div>
             </div>
 
@@ -1134,13 +1130,13 @@
               <label for="formMessage">Message</label>
               <div class="input-wrap textarea-wrap">
                 <i class="fa-regular fa-comment-dots"></i>
-                <textarea id="formMessage" name="message" rows="3" placeholder="Hi Mounika, I'd love to connect regarding..." required></textarea>
+                <textarea id="formMessage" name="message" rows="3" placeholder="Your Message" required></textarea>
               </div>
             </div>
 
             <button type="button" class="btn-primary form-submit-btn" id="formSubmitBtn">
               <span>Send Message</span>
-              <i class="fa-solid fa-paper-plane"></i>
+              <i class="fa-solid fa-arrow-right"></i>
             </button>
 
             <div class="form-status" id="formStatus"></div>
@@ -1148,87 +1144,75 @@
         </div>
 
       </div>
-
     </div>
   </section>
 
-  <footer class="portfolio-footer">
+  <footer class="portfolio-footer real-footer">
     <div class="footer-container">
-      
-      <div class="footer-main-grid">
-        <div class="footer-col footer-brand-col">
-          <div class="footer-brand-header">
+
+      <div class="real-footer-grid">
+        <div class="real-footer-brand">
+          <div class="real-footer-logo-row">
+            <div class="sleek-logo-badge">M</div>
             <div>
               <span class="footer-name">Mounika Madupoju</span>
-              <span class="footer-role">Software Engineer (SDE) • Full Stack &amp; AI</span>
+              <span class="footer-role">Software Engineer (SDE) &bull; Full Stack &amp; AI</span>
             </div>
           </div>
-          <p class="footer-tagline">
-            Engineering robust software architectures, scalable full-stack web applications, and intelligent AI platforms.
+          <p class="real-footer-bio">
+            Computer Science (AI &amp; ML) engineer focused on scalable web architectures, REST APIs, and applied AI systems.
           </p>
           <div class="footer-status-pill">
             <span class="status-pulse-dot"></span>
-            <span>Open for SDE, Full Stack &amp; AI Roles</span>
+            <span>Open for SDE &amp; AI Roles</span>
           </div>
         </div>
 
-        <div class="footer-col">
-          <h4 class="footer-col-title">Navigation</h4>
-          <ul class="footer-nav-list">
-            <li><a href="#home"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
-            <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> About</a></li>
-            <li><a href="#skills"><i class="fa-solid fa-chevron-right"></i> Skills</a></li>
-            <li><a href="#projects"><i class="fa-solid fa-chevron-right"></i> Projects</a></li>
-            <li><a href="#founder"><i class="fa-solid fa-chevron-right"></i> CareerX Origin</a></li>
-            <li><a href="#experience"><i class="fa-solid fa-chevron-right"></i> Experience</a></li>
-            <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+        <div class="real-footer-col">
+          <h4 class="real-footer-heading">Navigation</h4>
+          <ul class="real-footer-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Tech Stack</a></li>
+            <li><a href="html/projects.html">Projects</a></li>
+            <li><a href="html/experience.html">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
 
-        <div class="footer-col">
-          <h4 class="footer-col-title">Featured Work</h4>
-          <ul class="footer-nav-list">
-            <li><a href="https://paypilot-brown.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> PayPilot AI</a></li>
-            <li><a href="https://github.com/madupojumounika/medlink" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> MedLink AI</a></li>
-            <li><a href="https://lifepilot-alexa-action-agent.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> LifePilot</a></li>
-            <li><a href="https://codementor-ai.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> CodeMentor</a></li>
-            <li><a href="https://www.npmjs.com/package/countro" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Countro (CLI)</a></li>
-            <li><a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> CareerX Origin</a></li>
+        <div class="real-footer-col">
+          <h4 class="real-footer-heading">Featured Projects</h4>
+          <ul class="real-footer-list">
+            <li><a href="https://code-mentor-roan.vercel.app/" target="_blank" rel="noopener noreferrer">CodeMentor</a></li>
+            <li><a href="https://paypilot-brown.vercel.app/" target="_blank" rel="noopener noreferrer">PayPilot AI</a></li>
+            <li><a href="https://medlink-nine-iota.vercel.app/" target="_blank" rel="noopener noreferrer">MedLink AI</a></li>
+            <li><a href="https://flavor-haven-eta.vercel.app/" target="_blank" rel="noopener noreferrer">Flavor Haven</a></li>
+            <li><a href="https://www.npmjs.com/package/countro" target="_blank" rel="noopener noreferrer">Countro CLI</a></li>
+            <li><a href="https://lifepilot-alexa-action-agent.vercel.app/" target="_blank" rel="noopener noreferrer">LifePilot</a></li>
           </ul>
         </div>
 
-        <div class="footer-col">
-          <h4 class="footer-col-title">Get In Touch</h4>
-          <p class="footer-connect-desc">Direct communication channels for collaborations, opportunities, and inquiries.</p>
-          <div class="footer-social-strip">
-            <a href="https://github.com/madupojumounika" target="_blank" rel="noopener noreferrer" title="GitHub" class="footer-social-icon">
-              <i class="fa-brands fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/mounikamadupoju/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="footer-social-icon linkedin">
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-            <a href="https://x.com/Mouni_Madupoju" target="_blank" rel="noopener noreferrer" title="X (Twitter)" class="footer-social-icon twitter">
-              <i class="fa-brands fa-x-twitter"></i>
-            </a>
-            <a href="https://whatsapp.com/channel/0029VbDSjbhL7UVTRuKlPl2m" target="_blank" rel="noopener noreferrer" title="WhatsApp Channel" class="footer-social-icon whatsapp">
-              <i class="fa-brands fa-whatsapp"></i>
-            </a>
-            <a href="mailto:madupojumounika0@gmail.com" title="Email" class="footer-social-icon email">
-              <i class="fa-regular fa-envelope"></i>
+        <div class="real-footer-col">
+          <h4 class="real-footer-heading">Get In Touch</h4>
+          <ul class="real-footer-contact">
+            <li><i class="fa-regular fa-envelope"></i> <a href="mailto:madupojumounika0@gmail.com">madupojumounika0@gmail.com</a></li>
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:+919121823390">+91 9121823390</a></li>
+            <li><i class="fa-solid fa-location-dot"></i> <span>Hyderabad, Telangana, India</span></li>
+          </ul>
+          <div class="real-footer-actions">
+            <button type="button" class="dock-copy-btn" id="footerCopyEmailBtn" data-email="madupojumounika0@gmail.com">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Email</span>
+            </button>
+            <a href="assets/resume.pdf" download="Mounika_Madupoju_Resume.pdf" target="_blank" class="real-footer-resume">
+              <i class="fa-solid fa-file-arrow-down"></i> Resume
             </a>
           </div>
-          <div class="footer-location-tag">
-            <i class="fa-solid fa-location-dot"></i> Hyderabad, Telangana, India
-          </div>
-        </div>
-      </div>
-
-      <div class="footer-bottom-bar">
-        <div class="footer-copyright">
-          <span>&copy; 2026 Mounika Madupoju. All rights reserved.</span>
         </div>
 
-        <button type="button" class="footer-rocket-launch" id="rocketLaunchBtn" title="Ignite 3D Rocket &amp; Launch to Top" aria-label="Launch 3D Rocket Back to Top">
+        <div class="real-footer-launch-col">
+          <button type="button" class="footer-rocket-launch" id="rocketLaunchBtn" title="Ignite 3D Rocket &amp; Launch to Top" aria-label="Launch 3D Rocket Back to Top">
           <div class="rocket-3d-stage" id="rocketStage">
             <div class="rocket-pad-glow"></div>
             <div class="rocket-pad-base"></div>
@@ -1332,7 +1316,8 @@
             <span class="rocket-telemetry">STAGE 01 • READY</span>
             <span class="rocket-cta-text">Launch to Top <i class="fa-solid fa-rocket"></i></span>
           </div>
-        </button>
+          </button>
+        </div>
       </div>
 
     </div>
@@ -1352,6 +1337,7 @@
     </div>
   </div>
 
+  <canvas id="botanicalLeafCanvas" class="botanical-leaf-canvas" aria-hidden="true"></canvas>
   <canvas id="rocketFxCanvas" class="rocket-fx-canvas" aria-hidden="true"></canvas>
 
   <script type="module" src="js/main.js"></script>
